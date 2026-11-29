@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Job Catalog &amp; the Pay Cooperative — Vizsla OS</title>
+<meta name="description" content="IDenty Pro ships a canonical job catalog — every job with a full title, an abbreviation and a permanent IDenty job code, cross-referenced to federal SOC/O*NET codes — and a peer-to-peer compensation cooperative: per-person anonymized pay records, shared give-to-get under a confidentiality pact, never averaged at the source. Plus the signed update channel that keeps both current.">
+<link rel="stylesheet" href="style.css?v=4">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('v3-armed');}if(new URLSearchParams(location.search).has('stage')){document.documentElement.classList.add('v3-qa');}</script>
+<style>
+.jobtab{border-collapse:collapse;width:100%;margin:1rem 0 1.4rem;font-size:.95rem}
+.jobtab th,.jobtab td{border-top:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+.jobtab thead th{border-top:none;border-bottom:2px solid var(--line);font-family:var(--font-display);font-size:.85rem}
+.jobtab td.code,.jobtab td.pin{white-space:nowrap;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Vizsla OS — home">
+      <img src="assets/vizsla-mark.jpg" width="38" height="38" alt="">
+      <span class="wordmark">VIZSLA</span>
+    </a>
+    <nav class="main navdesk" aria-label="Main">
+      <ul>
+        <li><a href="business.html">Business Home</a></li>
+        <li><a href="identy-pro.html">IDenty Pro</a></li>
+        <li><a href="job-catalog.html" aria-current="page">Job Catalog &amp; Pay Data</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="compare.html">Comparison</a></li>
+        <li><a href="jobs-compare.html">Recruiting/Job Boards</a></li>
+        <li><a href="compliance.html">Compliance Libraries</a></li>
+        <li><a href="index.html">For Consumers</a></li>
+      </ul>
+    </nav>
+    <details class="navmob">
+      <summary>Menu</summary>
+      <nav class="main mainmob" aria-label="Main">
+        <ul>
+        <li><a href="business.html">Business Home</a></li>
+        <li><a href="identy-pro.html">IDenty Pro</a></li>
+        <li><a href="job-catalog.html" aria-current="page">Job Catalog &amp; Pay Data</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="compare.html">Comparison</a></li>
+        <li><a href="jobs-compare.html">Recruiting/Job Boards</a></li>
+        <li><a href="compliance.html">Compliance Libraries</a></li>
+        <li><a href="index.html">For Consumers</a></li>
+      </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="pagehead">
+    <p class="eyebrow">For Businesses</p>
+    <h1>Every job has a code.<br>Every code has a market.</h1>
+  </div>
+
+  <article class="prose">
+    <p><strong>Status, up front:</strong> the three things on this page
+    &mdash; the Job Catalog, the Compensation Cooperative and the update
+    channel that feeds them &mdash; are fully designed and specified, and
+    they are in IDenty Pro&rsquo;s build queue. They are not in the
+    shipping product yet. What ships today is
+    <a href="identy-pro.html">IDenty Pro itself</a>, graded feature by
+    feature on the <a href="compare.html">comparison page</a>. This page
+    is the committed design, published so you can hold us to it.</p>
+
+    <h2>The problem: your jobs live in a private table, and your pay
+    data is sold back to you as an average</h2>
+    <p>Every employer keeps the same secret table: the list of its jobs,
+    each with a full title, maybe an abbreviation, and a job code that
+    means something only inside that building. Switch HR systems and the
+    table is the migration &mdash; somebody re-keys your whole world,
+    code by code, into the new vendor&rsquo;s empty framework, because
+    the big platforms sell you the framework and leave the content to
+    consultants. And when you want to know what a job should pay, the
+    survey industry sells you back an <em>average</em> &mdash; a number
+    that lies precisely when your team is small. Two bus drivers: one
+    hired last spring, one with twenty years in. Their average describes
+    a driver who does not exist, and it moves every time one of them
+    retires. IDenty&rsquo;s answer is to fix both halves at the root:
+    ship the table, and share the records &mdash; never the average.</p>
+
+    <h2>The IDenty Job Catalog</h2>
+    <p>The catalog ships <em>with</em> IDenty Pro: one canonical table of
+    jobs, identical on every installation. Every entry carries a full
+    title, an abbreviation, and an <strong>IDenty job code</strong> in
+    FAMILY&ndash;SERIAL form &mdash; a three-letter family mnemonic plus
+    a serial number, like <strong>PVD-0011</strong>. A code is minted
+    once, bound to one job forever, and retired when the job is
+    deprecated &mdash; never reused, never quietly redefined. It is the
+    same law IDenty applies to person IDs, applied to jobs. Every entry
+    also carries its federal cross-references &mdash; the SOC code and
+    the O*NET-SOC code it pins to &mdash; so your table and the
+    government&rsquo;s statistics are never strangers.</p>
+    <p>The distinctions are as fine as the labour market&rsquo;s own.
+    &ldquo;Driver&rdquo; is not a job; these are:</p>
+    <table class="jobtab">
+      <caption style="text-align:left;padding-bottom:.4rem">Example
+      entries from the Transportation &amp; Fleet families</caption>
+      <thead><tr><th>Job</th><th>IDenty code</th><th>Federal pin
+      (O*NET-SOC)</th></tr></thead>
+      <tbody>
+      <tr><td>Bus Driver, School</td><td class="code">PVD-0011</td><td class="pin">53-3051.00</td></tr>
+      <tr><td>Bus Driver, Transit and Intercity</td><td class="code">PVD-0012</td><td class="pin">53-3052.00</td></tr>
+      <tr><td>Shuttle Driver, Courtesy</td><td class="code">PVD-0021</td><td class="pin">53-3053.00</td></tr>
+      <tr><td>Taxi Driver</td><td class="code">PVD-0031</td><td class="pin">53-3054.00</td></tr>
+      <tr><td>Valet Driver</td><td class="code">PVA-0007</td><td class="pin">53-6021.00</td></tr>
+      <tr><td>Porter, Service (Auto)</td><td class="code">PVA-0014</td><td class="pin">title entry*</td></tr>
+      <tr><td>Porter, Baggage (Hotel)</td><td class="code">GST-0009</td><td class="pin">39-6011.00</td></tr>
+      <tr><td>Porter, Freight</td><td class="code">pack entry</td><td class="pin">53-7062.00</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.9rem">*&ldquo;Porter&rdquo; splits three ways
+    by industry &mdash; auto service, hotel baggage, freight &mdash;
+    because employers hire them as three different jobs; the dealership
+    porter is a title entry in the auto retail pack, pinned to its
+    occupation like every entry. Example codes shown; serials are
+    assigned in creation order.</p>
+    <p><strong>How big is it, honestly?</strong> No occupation taxonomy
+    on Earth reaches five thousand &mdash; the federal SOC stops at 867
+    detailed occupations and O*NET at 1,016. So the catalog is built in
+    layers, and we print the arithmetic instead of a bare number:
+    <strong>1,016 O*NET occupations at the core</strong>, plus roughly
+    <strong>1,750 authored specializations</strong> in industry packs
+    (auto retail first, then K-12, healthcare, freight, hospitality,
+    higher education), plus roughly <strong>2,250 promoted real-world
+    titles</strong> &mdash; distinct jobs employers actually hire under,
+    drawn from the federal title files &mdash; growing toward
+    <strong>about 5,000 catalog entries</strong>. Behind them sits an
+    alias index of some 60,000 further titles that powers search and
+    conversion; aliases are never counted as entries. Wherever a printed
+    total appears in the product, the by-layer breakdown appears with
+    it.</p>
+    <p>The catalog&rsquo;s occupational core is built on the
+    <strong>O*NET Database</strong>, sponsored by the U.S. Department of
+    Labor, Employment and Training Administration, and used under the
+    Creative Commons Attribution 4.0 licence (CC BY 4.0). The SOC spine
+    is U.S. Bureau of Labor Statistics material in the public domain.</p>
+    <p><strong>Categories you switch, not scroll.</strong> Jobs sit in a
+    tree three levels deep &mdash; function, family, sub-family &mdash;
+    and nobody ever faces the whole list at once. At setup you pick a
+    preset &mdash; K-12 District, University, Hospital, Auto Dealership
+    Group, Freight &amp; Logistics, Hospitality, General Employer, or
+    Custom &mdash; and from then on every category is a switch your HR
+    staff can flip: an elementary school never enables the physician
+    categories, and as the business grows it turns on more, job by job
+    if it wants (a school with the clinical tree off can still switch on
+    exactly School Nurse). Switching a category off shows you first how
+    many people currently hold jobs in it &mdash; their records are
+    never touched; switches govern what pickers offer for <em>new</em>
+    assignments, nothing else. A job your business has that the catalog
+    lacks becomes a local job in your own <strong>LOC-</strong>
+    namespace the same day, never blocked, and can be pinned to a
+    canonical code when one is minted.</p>
+    <p><strong>Converting is a crosswalk, not a re-keying.</strong>
+    Import your existing code table exactly as it stands. The crosswalk
+    engine proposes a match for every legacy code &mdash; an exact
+    match, a ranked shortlist with its confidence and the alias it
+    matched on, or honestly nothing &mdash; and a person confirms every
+    single mapping. Nothing is ever auto-applied. One legacy code can
+    split across several catalog jobs; several can merge into one;
+    leftovers stay on an unresolved list that reconciles to the row
+    until it reaches zero or is waived with a note. Then choose your
+    cutover: adopt IDenty codes as your table, or keep your legacy codes
+    printed beside ours for a transition you set. A confirmed crosswalk
+    can even be shared &mdash; another employer leaving the same legacy
+    system can start from your mapping as its suggestion set.</p>
+    <p>Once jobs carry codes, the rest of IDenty keys on them: a job
+    posting stamps its code at creation, pay scales attach to codes
+    instead of title spellings, and peer groups stop fragmenting because
+    three departments spelled &ldquo;shuttle driver&rdquo; three
+    ways.</p>
+
+    <h2>The Compensation Cooperative</h2>
+    <p>The catalog gives every job a code. The Cooperative gives every
+    code a market &mdash; without a vendor in the middle and without a
+    central pool anywhere. Participating employers exchange
+    <strong>per-person anonymized pay records</strong> directly with
+    peers they choose: each record is a job code, a pay figure, a
+    career-stage band, and nothing that names a person or an employer
+    &mdash; no names, no identifiers, no protected-class fields, no hire
+    dates. Records pool on <em>your own server</em>, origin-free, and
+    the percentiles are computed over the real pooled distribution.
+    That is the statistical point of sharing records instead of
+    averages: the median of a hundred real salaries is a fact; the
+    average of two companies&rsquo; averages is a rumour.</p>
+    <p><strong>Give to get.</strong> Current-year figures are visible
+    only to institutions that contribute. Don&rsquo;t share, and the
+    cooperative&rsquo;s current data stays closed to you &mdash; with
+    one bounded exception: a brand-new business at first-time setup gets
+    a founding window (it opens once a full quarter has closed, and it
+    ends at twelve months or the moment it releases its first
+    contribution, whichever comes first; there is never a second one).
+    Data from the two prior calendar years is open to any IDenty
+    institution under the same pact and the same safety floors.</p>
+    <p><strong>The pact.</strong> Before any person sees a cooperative
+    figure, they click through a confidentiality agreement, personally
+    &mdash; there is no institution-level click. It says, in plain
+    words: these figures are for your own compensation planning; you
+    will not copy, export or share them outside this system, and you
+    will not ask any participating employer for their underlying pay
+    data outside this system; you will not try to work out which
+    employer or employee a figure came from; and you will not use them
+    to fix, coordinate or align wages with any other employer &mdash;
+    comparing is lawful, agreeing is not. The attestation is recorded
+    with the viewer&rsquo;s name and date, every figure viewed is
+    logged, and the agreement renews annually.</p>
+    <p><strong>Why the ageing is a legal feature, not a delay.</strong>
+    Federal antitrust law treats wage-data exchanges between competing
+    employers seriously &mdash; the agencies&rsquo; current guidelines
+    say sharing through software counts, and a recent federal case let
+    a challenge proceed against an exchange that was per-participant,
+    current, and give-to-get. So the cooperative is built the way the
+    case law points: <strong>no figure is ever fresher than three
+    months old, in any tier</strong> &mdash; &ldquo;current year&rdquo;
+    means the current year&rsquo;s closed, aged quarters, never live
+    payroll. And no figure renders at all until the cell behind it
+    passes three floors: at least <strong>5 contributing
+    institutions</strong>, at least <strong>11 pooled records</strong>,
+    and <strong>no single employer above 25%</strong> of the cell.
+    What you ever see is an aggregate &mdash; the 25th, 50th and 75th
+    percentiles &mdash; never a person&rsquo;s pay, never a
+    company&rsquo;s.</p>
+    <p><strong>The search is the ladder.</strong> There is no query box
+    to interrogate; there is a fixed ladder of views: a job code, at
+    national, Census region, Census division, or state level, for all
+    career stages or one &mdash; <strong>early</strong> (under 2 years
+    in the job), <strong>mid</strong> (2 to under 7), <strong>senior</strong>
+    (7 or more) &mdash; full-time or all staff. If the cell you asked
+    for fails a floor, the view steps up the ladder to the finest level
+    that passes and prints that it did. So the working question is
+    simply answered: <em>what does a Bus Driver, Transit and Intercity
+    (PVD-0012) make in Florida at mid-career &mdash; and what benefits
+    typically come with it?</em> Inside IDenty, the same market column
+    appears beside your own Bottom / Middle / Top in the Pay Scale
+    Check, labelled as the aged market reference it is; it never
+    overwrites or &ldquo;corrects&rdquo; your scale.</p>
+    <p><strong>Benefits ride along.</strong> Once a year each
+    participating employer answers a 21-question survey &mdash;
+    comprehensive, not annoying: who is eligible for benefits (all
+    staff, full-time only, nobody beyond the legal minimum), waiting
+    periods and premium shares, how time off is banked (separate
+    vacation and sick banks, or one combined pot), vacation days at 1,
+    5 and 10 years, paid holidays, carryover and payout, retirement
+    plan and contribution, bonuses, paid parental and bereavement
+    leave, tuition help, remote eligibility. The answers travel with
+    the pay data and render as the benefits picture of the very cell
+    you are looking at: <em>of the 9 institutions behind this figure, 7
+    keep a separate sick bank (median 6 days); 8 offer a median 15
+    vacation days at 5 years.</em> A pay figure that arrives wearing its
+    typical benefits is worth ten that arrive naked.</p>
+
+    <h2>Always current: one signed channel</h2>
+    <p>A catalog and a compliance library are only as good as their last
+    refresh, so IDenty Pro is getting a real update system &mdash; four
+    channels over one signed pipe. <strong>Urgent code updates</strong>
+    (security fixes) check daily and, by default, download and verify
+    themselves ready for one click &mdash; an admin can grant standing
+    auto-apply, and the grant, its scope, and every use of it are
+    recorded facts. <strong>Scheduled code updates</strong> arrive
+    weekly, inside a maintenance window you set. <strong>Content
+    packs</strong> &mdash; courses and libraries &mdash; are data,
+    never code, and can never change the version of a course a learner
+    is standing in the middle of. <strong>Reference-data updates</strong>
+    carry new catalog versions and refreshed posters and safety sheets,
+    effective dates and sources attached. Every package is signed;
+    trust comes from the signature, never from the server that handed
+    you the bytes. Before anything applies, the server snapshots
+    itself; after it applies, a health gate checks the new version
+    actually answers &mdash; and if it doesn&rsquo;t, the server rolls
+    itself back, no human required. Your instance <em>pulls</em>; a
+    check sends no identifier, no version, no telemetry &mdash; there
+    is nothing to phone home <em>to</em>. And for the school whose
+    server will never see the internet, the identical signed package
+    imports from a USB stick, verified exactly the same way.</p>
+
+    <h2>Where this stands</h2>
+    <p>Honest status, in the same size type as everything else on this
+    page: the Job Catalog, the Compensation Cooperative and the update
+    channel are <strong>specified in full and in the build queue</strong>
+    &mdash; committed design, not shipping features. IDenty Pro itself
+    ships today with its person record, pay scales keyed by title, and
+    the rest of the shelf on the <a href="identy-pro.html">IDenty Pro
+    page</a>; the catalog gives those scales their permanent key, the
+    cooperative gives them a market, and the channel keeps both
+    current. When each piece ships, the
+    <a href="compare.html">comparison page</a> will say so, in its own
+    row, the day it happens. Questions:
+    <a href="mailto:admin@vizslaos.com">admin@vizslaos.com</a>.</p>
+  </article>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <strong>Vizsla OS</strong><br>
+        Built in Leesburg, Florida, by Richard Garrison<br>
+        and the AI he directs.
+        <p class="contactline">Contact: <a href="mailto:admin@vizslaos.com">admin@vizslaos.com</a><br>
+        <a href="https://instagram.com/richardgarrisonia">Instagram</a> &middot;
+        <a href="https://facebook.com/richard.garrison.731917">Facebook</a> &middot;
+        <a href="https://www.linkedin.com/in/garrisonrichard">LinkedIn</a></p>
+      </div>
+      <div>
+        <a href="why.html">Why Vizsla?</a><br>
+        <a href="story.html">The Story</a><br>
+        <a href="dogs.html">Meet our dogs</a><br>
+        <a href="inside.html">What&rsquo;s inside</a><br>
+        <a href="phone-and-texting.html">Phone &amp; texting</a><br>
+        <a href="tv.html">TV Launcher</a><br>
+        <a href="arcade.html">Vizsla Arcade</a><br>
+        <a href="future.html">Future developments</a><br>
+        <a href="furniture.html">Furniture &amp; appearance</a><br>
+        <a href="hardware.html">Tested hardware</a><br>
+        <a href="app-format.html">How Vizsla apps ship</a><br>
+        <a href="shelf.html">The Shelf</a><br>
+        <a href="install.html">Install &amp; Ferry</a><br>
+        <a href="savings.html">What you stop paying for</a><br>
+        <a href="kindness.html">Kindness &amp; privacy</a><br>
+        <a href="feedback.html">Get involved</a>
+      </div>
+      <div>
+        In active development.<br>
+        No download yet &mdash; honestly.<br>
+        <a href="inside.html#try-profiler">Except System Profiler &mdash; try it today</a>
+      </div>
+    </div>
+    <p class="fineprint">No form, no cookies, no trackers &mdash; and no pretend inbox.
+    The links on this page are plain links, in the open, to places that exist.</p>
+  </div>
+    <p class="disclaimer">Vizsla OS is an independent, open-source project. It has no corporate or organizational sponsors, and it is not endorsed or approved by any company or organization. Product and company names mentioned on this site belong to their owners; using a name here doesn't imply endorsement or approval by — or of — anyone.</p>
+  </footer>
+</body>
+</html>
