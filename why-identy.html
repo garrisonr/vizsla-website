@@ -297,6 +297,90 @@
     It just hadn&rsquo;t been built by anyone who had to read
     the replies.</p>
 
+    <h2>Late data leaves the door open</h2>
+
+    <p>Another practitioner said the quiet part out loud, in a
+    different thread on the same network: <em>your HRIS is now a
+    security system &mdash; most organisations still staff it
+    like a filing cabinet.</em> Think about what the HR system
+    feeds. Single sign-on. Badge access. The laptop, the email
+    account, the shared drives. IT does not learn that someone
+    left from that person&rsquo;s manager; it learns from the
+    HRIS feed, whenever the feed happens to change. Which means
+    the speed of ordinary HR data entry is not clerical hygiene.
+    It is a security control &mdash; one that, as the thread put
+    it, HR teams aren&rsquo;t measured on, staffed for, or even
+    told about.</p>
+
+    <p>The receipts are not exotic. A termination entered three
+    days late is three days of a former employee still holding
+    the keys &mdash; every downstream system faithfully keeping
+    the door open, because the record they all trust was never
+    updated. Transfers are the same risk in quieter form: one
+    commenter described a team move six months old whose access
+    to the old team&rsquo;s finance drive was never pulled,
+    because the person legitimately works there and the stale
+    fact was the job, not the employment. Auditors have started
+    comparing the termination date against the date access was
+    actually removed, and <em>entered after the last day</em> is
+    becoming a finding in its own right. And the sharpest
+    receipt of all: a termination keyed today carrying last
+    week&rsquo;s effective date can slip straight past a feed
+    that only picks up rows effective today &mdash; so the
+    access is never pulled at all. Sloppy in, exposed out.</p>
+
+    <p>Here is what IDenty Pro does about the part that happens
+    inside its own walls, stated at its honest stage. When a
+    separation is approved in the Tasks flow, it does not sit in
+    a queue of good intentions: the affiliation ends and the
+    person&rsquo;s login is disabled in the same flow, the
+    moment the change lands &mdash; nobody keeps an IDenty
+    login because a form was waiting on a desk. The lifecycle
+    webhooks that feed other systems are shipped, and they fire
+    when a change is <em>written</em>, stamped with the
+    write&rsquo;s own time &mdash; nothing in the delivery path
+    filters by effective date, so a termination keyed late with
+    last week&rsquo;s last day still goes out on the next sweep
+    instead of falling through the backdated trap above. One
+    honest gap, named rather than buried: changes made through
+    the newest Tasks flow do not emit their webhook event yet.
+    Closing that is written into the spec below as a fix with a
+    test attached, not left as a surprise for the first security
+    team that subscribes.</p>
+
+    <p>The rest of the thread&rsquo;s demand has a name here,
+    <strong>Entry Lag</strong>, and its honest stage is:
+    <em>specified in full, and in the build queue</em> &mdash;
+    not shipped yet, and this page won&rsquo;t pretend
+    otherwise. The spec starts from a fact the incumbents seem
+    not to have noticed: the lag is already recorded. Every
+    change request carries its effective date, the moment it
+    was entered, the moment a second person decided it, and
+    the moment it was applied &mdash; four timestamps nobody
+    ever subtracts. Entry Lag subtracts them. Entry lag,
+    decision lag, and apply lag are reported separately, never
+    blended, so a request keyed on time and approved late is
+    never blamed on the person who keyed it. A termination
+    recorded after its last day becomes named work on the Tasks
+    home the moment it lands &mdash; <em>confirm access was
+    pulled everywhere: badge, email, drives</em> &mdash; and it
+    closes only when a named person attests, on the record,
+    that the keys came back. A landed transfer opens the same
+    kind of item for the old unit&rsquo;s access. And the
+    auditor&rsquo;s two columns &mdash; last day, and the date
+    access was removed &mdash; sit side by side in one view,
+    instead of being reconstructed from three systems during
+    the worst week of somebody&rsquo;s year.</p>
+
+    <p>One limit, said plainly because the thread said it
+    plainly: the bottleneck is often a manager who never starts
+    the change, and no system can measure a conversation that
+    hasn&rsquo;t happened. Entry Lag measures from the moment
+    the change is entered &mdash; the part that leaves a fact.
+    What it refuses to do is let the measurable part stay
+    invisible. A security control nobody measures is not a
+    control; it is a hope with a login screen.</p>
+
     <h2>The honest part</h2>
 
     <p>We should be honest about what this is. It is possible that
