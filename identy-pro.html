@@ -844,6 +844,143 @@
     deployment beside it. Until then, organizations curious about either are
     welcome to write: <a href="mailto:admin@vizslaos.com">admin@vizslaos.com</a>.</p>
 
+    <h2>What we&rsquo;re building next &mdash; specced, dated, and public</h2>
+    <p>On the evening of Sunday, November 29, 2026, we read working HR
+    people describing, in public, exactly where their systems fail
+    them &mdash; and turned each complaint into a written specification
+    with testable acceptance criteria before writing a line of code.
+    <strong>None of what follows is in the shipped product yet.</strong>
+    Each entry carries its honest stage, and this section will change
+    as the stages do. The release standing in front of the queue
+    &mdash; a Tasks home that gathers a person&rsquo;s work in one
+    place, and staff scheduling &mdash; is in final testing tonight
+    and deploys to our own servers when its last suite passes; several
+    builds below stand on it.</p>
+
+    <h3>The 2&nbsp;a.m. rejection</h3>
+    <p>Applicant systems batch their bad news, so rejection mail lands
+    at 1:54&nbsp;a.m., on Thanksgiving, at 3&nbsp;a.m. One recruiter in
+    the thread had no delay option at all &mdash; her system
+    &ldquo;sent right away.&rdquo; <strong>Polite Sending</strong>
+    holds candidate-facing news to human hours, on the
+    institution&rsquo;s own clock and holiday calendar: the decision
+    is never delayed, only the envelope waits. A companion guard makes
+    sure a held message can never become silence &mdash; an
+    application left idle in a stage past its threshold surfaces as
+    work on the Tasks home. <em>Stage: specification done; first
+    build in line behind the current release.</em> The full story is
+    on the <a href="why-identy.html">Why page</a>.</p>
+
+    <h3>Late data leaves the door open</h3>
+    <p>A termination entered three days late is three days a former
+    employee still holds badge, email, and drive access &mdash; and
+    auditors have begun writing &ldquo;entered after the last
+    day&rdquo; as a finding. <strong>Entry Lag</strong> measures the
+    gap between when a change took effect and when it was entered,
+    decided, and applied &mdash; three numbers, never blended &mdash;
+    and turns every late termination and landed transfer into a named
+    attestation: a human confirms the keys came back, everywhere.
+    <em>Stage: specification done; build queued behind the current
+    release.</em> Also on the <a href="why-identy.html">Why page</a>.</p>
+
+    <h3>What a role is actually for</h3>
+    <p>HR systems know who people are, who they report to, and what
+    they&rsquo;re paid &mdash; not what each role is accountable for,
+    which goals it serves, or which skills the work requires. That
+    missing layer is what any honest answer about how an organization
+    works would have to stand on. <strong>Role Scorecards &amp; Goal
+    Roll-Up</strong> writes it down: a versioned scorecard for every
+    role in the job catalog &mdash; accountabilities, success
+    measures, required skills &mdash; and goals that roll from person
+    to team to institution, each carrying its contribution in its
+    owner&rsquo;s own words. Structure, never a score pinned on a
+    person. <em>Stage: specification done.</em> The reasoning is on
+    the <a href="ai.html">AI page</a>.</p>
+
+    <h3>Every paycheck shows its work</h3>
+    <p>&ldquo;The problem isn&rsquo;t always where the error shows
+    up.&rdquo; A discrepancy on a paycheck usually started weeks
+    earlier &mdash; a configuration, a deduction mapped wrong, a tax
+    table gone stale. Our own audit found the foundation strong (a
+    hash-chained audit log, one record, no internal transfers to lose
+    data in) and the surface missing: a pay figure cannot today walk
+    you back to its cause. <strong>Paycheck Provenance</strong>
+    records the derivation behind every computed pay figure, lets you
+    trace any line in plain language, and shows what a configuration
+    change will touch <em>before</em> you confirm it. <em>Stage:
+    specification done.</em></p>
+
+    <h3>QR codes, without the racket</h3>
+    <p>&ldquo;Free&rdquo; QR generators route their codes through
+    links that expire in fourteen days unless you pay rent;
+    print-ready files sit behind a Pro tier; the sign you laminated
+    stops working. IDenty already mints the payloads &mdash; signed
+    event check-in tokens, job-posting links &mdash; and has no way
+    to print them as codes. <strong>QR Codes</strong> builds one
+    generator into the product: static codes that encode the
+    destination itself, never a redirect through us; no expiry, no
+    scan tracking, no watermark, print-grade files included.
+    <em>Stage: specification done; build under way.</em></p>
+
+    <h3>Who is allowed to say no</h3>
+    <p>Ask an organization who may <em>decline</em> a change request
+    &mdash; not process it, decline it, and have the no hold &mdash;
+    and the answer usually lives in one title-holder&rsquo;s head and
+    leaves when they do. Our audit found no register of that
+    authority, no appeal route, and declines that record no reason.
+    <strong>Decline Authority</strong> writes the standing down:
+    which role may decline which class of request, on principles
+    stated in plain language; a reason on every no; one appeal,
+    decided by a different human; and a memory that surfaces a prior
+    no when the same ask arrives at a different desk. <em>Stage:
+    specification done; build under way.</em></p>
+
+    <h3>The seat is a record</h3>
+    <p>A position should exist empty or filled, keep its own history,
+    and survive its occupant. Ours did not exist at all: IDenty has
+    jobs and requisitions, but no position records &mdash; in the
+    vocabulary of the audit that found the gap, a job-management
+    system, with nothing written down to reconcile a plan against.
+    <strong>Positions</strong> builds the seat: a stable, never-reused
+    position ID; a lifecycle run through the approval machinery
+    already in the product; and a plan-versus-actual view. Running
+    job-only stays available &mdash; as a recorded institutional
+    choice, not an accident. <em>Stage: specification done; build
+    under way.</em></p>
+
+    <h3>The year, on one page</h3>
+    <p>Year-end isn&rsquo;t a deadline; it&rsquo;s a due date for work
+    already skipped &mdash; the tax-jurisdiction audit before W-2
+    season, deduction codes reconciled against carrier files, PTO
+    resets keyed to the plan year instead of an assumed January&nbsp;1.
+    <strong>The Annual Calendar</strong> holds the year&rsquo;s
+    repeating obligations as institution data, each surfaced as work
+    while it is still cheap to do and closed by a named human&rsquo;s
+    attestation; a missed one stays a named fact, never quietly
+    dropped. The starter United States federal pack is already
+    written: thirteen obligations, each labelled on its face &mdash;
+    2 statutory, 1 regulatory, 3 set by plan, 7 customary &mdash;
+    because a pack that won&rsquo;t say which of its deadlines are
+    law is guessing with your compliance. <em>Stage: specification
+    and starter pack done; build queued behind the current
+    release.</em></p>
+
+    <h3>No crossing fails silently</h3>
+    <p>One database ends the fifteen-system sprawl for the people
+    record &mdash; but IDenty still has sanctioned crossings:
+    regulator filings, exports, webhooks, the payroll boundary.
+    Auditing them against one question &mdash; when this breaks, who
+    knows? &mdash; convicted some of ours: failures that surface only
+    as a log line, or not at all. <strong>Crossing Health</strong>
+    keeps a registry of every crossing and one surface showing each
+    one&rsquo;s state, and makes the rule structural: an
+    undeliverable event becomes a named work item for a named human,
+    never just a log line. <em>Stage: specification done.</em></p>
+
+    <p>Every entry above began as somebody else&rsquo;s bad week,
+    posted in public. When a stage changes, this page changes with
+    it &mdash; that&rsquo;s the deal.</p>
+
     <h2>AI, on your terms</h2>
     <p>IDenty Pro ships no AI of its own &mdash; deliberately. Your AI
     reaches your records through IDenty&rsquo;s governed, audited API, on
