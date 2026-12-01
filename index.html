@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vizsla OS — one system, every shape. Private by design, kind on purpose.</title>
 <meta name="description" content="Vizsla OS is one system in every shape — desktop, tablet, TV, console, phone, dash — developed over months by one man and the AI he directs. Nothing requires an account.">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('v3-armed');}if(new URLSearchParams(location.search).has('stage')){document.documentElement.classList.add('v3-qa');}</script>
@@ -457,6 +457,10 @@
   var pct = stage.querySelector('[data-pct]');
   var totalSum = stage.querySelector('[data-total-sum]');
   var pinned = new URLSearchParams(location.search).get('p');
+  var hdr = document.querySelector('header.site');
+  function fitHead() { if (hdr) stage.style.setProperty('--v3-head', hdr.offsetHeight + 'px'); }
+  fitHead();
+  window.addEventListener('resize', fitHead);
   var ticking = false;
 
   function clamp(x, a, b) { return Math.min(b, Math.max(a, x)); }
@@ -500,7 +504,7 @@
       var pile = scene.querySelector('.v3-pile');
       if (pile) pile.style.opacity = String(seg(local, 0.15, 0.5));
     });
-    var r = seg(p, 0.865, 0.96);
+    var r = seg(p, 0.865, 0.92);
     if (resolution) {
       resolution.style.opacity = String(r);
       resolution.style.visibility = r > 0 ? 'visible' : 'hidden';
