@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Hires — New Hire Status Reports &amp; Dashboards — Vizsla OS</title>
+<meta name="description" content="My Hires is IDenty Pro&rsquo;s new-hire status report: one onboarding board seen through each role&rsquo;s lens — HR, IT, Employee Health, supervisors, finance, the CEO — with roadblocks named in plain words, milestone countdowns, three ways to take orientation attendance, and the same care for offboarding. A design preview: specced, queued, honestly labelled.">
+<link rel="stylesheet" href="style.css?v=5">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('v3-armed');}if(new URLSearchParams(location.search).has('stage')){document.documentElement.classList.add('v3-qa');}</script>
+<style>
+  .preview-note{
+    background:var(--bg-raise); border:1px solid var(--line); border-radius:1.25rem;
+    padding:1.3rem 1.5rem 1.15rem; margin:1.4rem 0 2rem; max-width:46rem;
+    box-shadow:0 1px 2px rgba(38,32,26,.05), 0 12px 32px -18px rgba(38,32,26,.28);
+  }
+  @media (prefers-color-scheme:dark){
+    .preview-note{box-shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 32px -18px rgba(0,0,0,.7)}
+  }
+  .preview-note p{margin:0}
+  .preview-note strong{color:var(--russet)}
+  figure.shot.narrow{max-width:26rem; margin-left:auto; margin-right:auto}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Vizsla OS — home">
+      <img src="assets/vizsla-mark.jpg" width="38" height="38" alt="">
+      <span class="wordmark">VIZSLA</span>
+    </a>
+    <nav class="main navdesk" aria-label="Main">
+      <ul>
+        <li><a href="business.html">Business Home</a></li>
+        <li><a href="identy-pro.html">IDenty Pro</a></li>
+        <li><a href="my-hires.html" aria-current="page">My Hires</a></li>
+        <li><a href="job-catalog.html">Job Catalog &amp; Pay Data</a></li>
+        <li><a href="why-identy.html">Why?</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="compare.html">Comparison</a></li>
+        <li><a href="jobs-compare.html">Recruiting/Job Boards</a></li>
+        <li><a href="compliance.html">Compliance Libraries</a></li>
+        <li><a href="index.html">For Consumers</a></li>
+      </ul>
+    </nav>
+    <details class="navmob">
+      <summary>Menu</summary>
+      <nav class="main mainmob" aria-label="Main">
+        <ul>
+        <li><a href="business.html">Business Home</a></li>
+        <li><a href="identy-pro.html">IDenty Pro</a></li>
+        <li><a href="my-hires.html" aria-current="page">My Hires</a></li>
+        <li><a href="job-catalog.html">Job Catalog &amp; Pay Data</a></li>
+        <li><a href="why-identy.html">Why?</a></li>
+        <li><a href="ai.html">AI</a></li>
+        <li><a href="compare.html">Comparison</a></li>
+        <li><a href="jobs-compare.html">Recruiting/Job Boards</a></li>
+        <li><a href="compliance.html">Compliance Libraries</a></li>
+        <li><a href="index.html">For Consumers</a></li>
+      </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="pagehead">
+    <p class="eyebrow">For Businesses</p>
+    <h1>My Hires — new hire status reports &amp; dashboards</h1>
+  </div>
+
+  <div class="preview-note">
+    <p><strong>Design preview — not a finished product.</strong> My Hires is
+    designed and fully specced (&sect;183 in the IDenty Pro build plan) and sits
+    in the build queue. It has not been built yet. Every screen below is an
+    interface design, drawn over fictional people at a fictional hospital, so
+    you can see exactly what is coming — and hold us to it.</p>
+  </div>
+
+  <article class="prose">
+    <h2>One board, every role&rsquo;s own slice</h2>
+    <p>Onboarding is a dozen small jobs owned by a dozen different people: the
+    offer packet, the background check, E-Verify, credentialing, the health
+    clearance, the IT account and laptop, the parking permit, benefits, the
+    orientation seat. In most organizations those live in separate inboxes, and
+    the only &ldquo;status report&rdquo; is somebody walking the halls asking.
+    My Hires keeps one step ledger for every hire and shows it through
+    <strong>lenses</strong>: HR sees the whole journey; IT sees accounts and
+    laptops; Employee Health sees clearances; a supervisor sees only their own
+    people; finance sees the pay steps; the CEO sees the company picture.</p>
+    <p>Every total is counted only over the hires and steps that lens is
+    allowed to see — a lens never whispers a count of what it is hiding.
+    Roadblocks are named in plain words, with the wait counted in days:
+    <em>waiting on Employee Health, day 6.</em> Countdowns ride on every card —
+    three days till orientation, seventy-eight days left in probation,
+    benefits enrollment opens in six hours — and a hire stays on the board
+    after day one, until every core milestone is met. Where a role does the
+    work, the action sits on the card itself: send the background check, assign
+    the account, send a reminder, share the status.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-board.jpg" width="1684" height="3536" alt="Design of the My Hires board through the HR lens: big-number tiles for open steps, due this week, and blocked steps; a roadblocks strip naming three waiting steps and how many days each has waited; one card per hire with chunky progress segments, every onboarding step and its state, milestone countdown chips, and Send reminder / Share status buttons; a Latest activity rail at the right" loading="lazy">
+      <figcaption><strong>The board, through the HR lens.</strong> One card per
+      hire, progress as segments you can count, roadblocks with the wait in
+      days — and the same board re-draws itself for IT, Employee Health, or a
+      supervisor, showing each role only its own steps.</figcaption>
+    </figure>
+
+    <h2>The dashboard — the whole company at a glance</h2>
+    <p>Executives don&rsquo;t need the granular detail, so for the CEO the
+    detail starts collapsed and the <strong>trends</strong> come first: how
+    this quarter compares to last quarter, and to the same quarter a year ago.
+    Every number prints its definition in small type right under it, so two
+    people reading the same tile are always reading the same number. And where
+    a figure would have to be invented — the shared cross-institution
+    benchmarks — the tile says <em>not connected</em> in plain words instead.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-ceo.jpg" width="1163" height="1123" alt="Design of the CEO dashboard: tiles for open positions (47), hires in flight (8), hires completed this quarter (23), average time to fill (38 days), orientation seats filled (83 percent on a sweep gauge), attrition (9.4 percent), a hires-by-department donut, and a shared-benchmarks tile reading Not connected; every tile carries its trend against last quarter and a year ago, and its definition in small type" loading="lazy">
+      <figcaption><strong>The CEO dashboard.</strong> Trends before detail:
+      this quarter against last quarter and a year ago, a definition under
+      every number, and an honest &ldquo;not connected&rdquo; where no honest
+      number exists yet.</figcaption>
+    </figure>
+
+    <h2>Taking attendance — the institution picks the method</h2>
+    <p>Orientation morning, a room full of new hires, and somebody has to mark
+    who is actually there. My Hires offers three ways, and the institution
+    chooses one in its settings. Whichever it picks, every check-in record
+    keeps the method that was used — a paper signature and an app scan never
+    pretend to be the same thing.</p>
+
+    <h3>1. The paper sheet</h3>
+    <p>The sign-in sheet generates itself from the class roster: names,
+    positions, and a signature line for each. Print it, put it on a clipboard,
+    and a pen does the rest. No devices, no accounts, nothing to charge. The
+    record says <em>paper sheet</em>, forever — nobody later mistakes it for
+    anything more certain than it is.</p>
+
+    <h3>2. The simple QR code</h3>
+    <p>One fixed code for the session, shown on the room screen or printed and
+    taped to the door. Any phone camera can read it — there is no app to
+    install and no account to create. The code opens a plain web page, the
+    hire types their employee ID, and they are marked present. Simple enough
+    for anybody, on any phone.</p>
+
+    <h3>3. The rotating code — the high-security option</h3>
+    <p>For institutions that need attendance to be proof, not just a record:
+    the room screen shows a code that <strong>changes every 30 seconds</strong>,
+    with a countdown ring so the room can see it refresh. A hire scans it with
+    the signed-in companion app — nothing to type, because the app already
+    knows who is holding the phone — and the check-in lands on that
+    person&rsquo;s own record. Nobody can check in as somebody else, and a
+    photographed code is dead within the minute, so a screenshot texted to a
+    friend still in the parking lot is worthless. If the screen or the app
+    fails, staff fallbacks stay honest: a facilitator can confirm a hire from
+    the roster or read out the desk code, and that check-in is recorded with
+    the method <em>and the staff member&rsquo;s name</em> attached — the
+    exception is visible, never silent.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-attendance.jpg" width="1163" height="769" alt="Design of the attendance settings: three method pills — Paper sheet, Simple QR code, Rotating code — with the rotating code selected; the room display shows a large QR code inside a countdown ring with the words New code in 18s, beside an explanation of the high-security option" loading="lazy">
+      <figcaption><strong>The rotating code, on the room screen.</strong> A new
+      code every 30 seconds, scanned with the signed-in app. The institution
+      picks its method — paper, simple QR, or rotating — and every record
+      keeps the method used.</figcaption>
+    </figure>
+
+    <h2>On the way out — offboarding</h2>
+    <p>When somebody leaves, the same board flips direction: get the laptop,
+    badge, and keys back; close every account; land the final pay on the right
+    date; end the benefits cleanly and get the COBRA notice out; and hand the
+    person&rsquo;s knowledge to a named human before the last day. Same lens
+    idea as onboarding — each role sees its own slice — and IT can revoke
+    access right from the card.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-offboarding.jpg" width="1359" height="1263" alt="Design of the offboarding board through the HR lens: one card per departing employee showing items returned (laptop, badge, keys), last day with a countdown, reason for leaving, exit interview state, accounts revoked count, final pay date, benefits end and COBRA notice state, knowledge transfer owner, and rehire eligibility" loading="lazy">
+      <figcaption><strong>Offboarding.</strong> Returns, revoked accounts, final
+      pay, COBRA, and knowledge transfer — tracked with the same care on the
+      way out as on the way in.</figcaption>
+    </figure>
+
+    <h2>The employee&rsquo;s own checklist</h2>
+    <p>Staff get the board; the employee gets a checklist, in the same plain
+    words, on their own phone. Everything a step needs rides on the item
+    itself, so nobody has to go hunting through email to finish a task: the
+    I-9 item carries the list of acceptable documents, one tap away; the
+    clinic item carries the phone number to call and the e-passport number to
+    quote; the courses are named, not numbered. There is a leaving version
+    too — knowledge-transfer notes, what to return and where, when the final
+    pay stub appears, and the day coverage ends.</p>
+
+    <figure class="shot narrow">
+      <img src="assets/identy-myhires-checklist.jpg" width="1000" height="5633" alt="Design of the employee checklist on a phone: a starting-a-job list (sign the offer letter, complete the I-9 with a link to the list of acceptable documents, call the clinic at the printed number quoting the printed e-passport number, complete three named compliance courses, pick up badge and parking permit) with a next-due banner and chunky progress segments, followed by the leaving-a-job version of the same list" loading="lazy">
+      <figcaption><strong>The employee&rsquo;s own checklist.</strong> Plain
+      words, the number to call and the number to quote printed on the item
+      itself — for starting a job and for leaving one.</figcaption>
+    </figure>
+
+    <h2>Where this stands</h2>
+    <p>My Hires is &sect;183 in the <a href="identy-pro.html">IDenty Pro</a>
+    build plan: fully specced, with its acceptance tests written, and queued
+    behind the work currently on the bench. When it ships, this page will say
+    so, and these designs will be replaced by captures of the real build —
+    the same deal as every other page here. Until then, the honest label
+    stays on top: <strong>design preview</strong>. The full picture of what
+    IDenty Pro does and doesn&rsquo;t do yet is on the
+    <a href="compare.html">comparison chart</a>.</p>
+  </article>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <strong>Vizsla OS</strong><br>
+        Built in Leesburg, Florida, by Richard Garrison<br>
+        and the AI he directs.
+        <p class="contactline">Contact: <a href="mailto:admin@vizslaos.com">admin@vizslaos.com</a><br>
+        <a href="https://instagram.com/richardgarrisonia">Instagram</a> &middot;
+        <a href="https://facebook.com/richard.garrison.731917">Facebook</a> &middot;
+        <a href="https://www.linkedin.com/in/garrisonrichard">LinkedIn</a></p>
+      </div>
+      <div>
+        <a href="why.html">Why Vizsla?</a><br>
+        <a href="story.html">The Story</a><br>
+        <a href="dogs.html">Meet our dogs</a><br>
+        <a href="inside.html">What&rsquo;s inside</a><br>
+        <a href="phone-and-texting.html">Phone &amp; texting</a><br>
+        <a href="tv.html">TV Launcher</a><br>
+        <a href="arcade.html">Vizsla Arcade</a><br>
+        <a href="future.html">Future developments</a><br>
+        <a href="furniture.html">Furniture &amp; appearance</a><br>
+        <a href="hardware.html">Tested hardware</a><br>
+        <a href="app-format.html">How Vizsla apps ship</a><br>
+        <a href="shelf.html">The Shelf</a><br>
+        <a href="install.html">Install &amp; Ferry</a><br>
+        <a href="savings.html">What you stop paying for</a><br>
+        <a href="kindness.html">Kindness &amp; privacy</a><br>
+        <a href="feedback.html">Get involved</a>
+      </div>
+      <div>
+        In active development.<br>
+        No download yet &mdash; honestly.<br>
+        <a href="inside.html#try-profiler">Except System Profiler &mdash; try it today</a>
+      </div>
+    </div>
+    <p class="fineprint">No form, no cookies, no trackers &mdash; and no pretend inbox.
+    The links on this page are plain links, in the open, to places that exist.</p>
+  </div>
+    <p class="disclaimer">Vizsla OS is an independent, open-source project. It has no corporate or organizational sponsors, and it is not endorsed or approved by any company or organization. Product and company names mentioned on this site belong to their owners; using a name here doesn't imply endorsement or approval by — or of — anyone.</p>
+  </footer>
+</body>
+</html>
