@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Hires — New Hire Status Reports &amp; Dashboards — Vizsla OS</title>
-<meta name="description" content="My Hires is IDenty Pro&rsquo;s new-hire status report: one onboarding board seen through each role&rsquo;s lens — HR, IT, Employee Health, supervisors, finance, the CEO — with roadblocks named in plain words, a bare readiness list, license and I-9 dashboards, milestone countdowns, three ways to take orientation attendance, and the same care for offboarding. A design preview: specced, queued, honestly labelled.">
+<meta name="description" content="My Hires is IDenty Pro&rsquo;s new-hire status report: one onboarding board seen through each role&rsquo;s lens — HR, IT, Employee Health, supervisors, finance, payroll, benefits, the CEO — with roadblocks named in plain words, a bare readiness list, license and I-9 dashboards, milestone countdowns, office lenses for Finance, Payroll, and Benefits, a Leave team dashboard whose routing hides the reason from notified roles, workers&rsquo; comp tracking, three ways to take orientation attendance, and the same care for offboarding. A design preview: specced, queued, honestly labelled.">
 <link rel="stylesheet" href="style.css?v=5">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -89,9 +89,11 @@
     My Hires keeps one step ledger for every hire and shows it through
     <strong>lenses</strong>: HR sees the whole journey; IT sees accounts and
     laptops; Employee Health sees clearances; a supervisor sees only their own
-    people; finance sees the pay steps; the CEO sees the company picture.</p>
+    people; the CEO sees the company picture.</p>
     <p>Every total is counted only over the hires and steps that lens is
     allowed to see — a lens never whispers a count of what it is hiding.
+    Payroll sees the pay setup; finance sees headcount and expense movement
+    by department, and nothing else.
     Roadblocks are named in plain words, with the wait counted in days:
     <em>waiting on Employee Health, day 6.</em> Countdowns ride on every card —
     three days till orientation, seventy-eight days left in probation,
@@ -101,7 +103,7 @@
     the account, send a reminder, share the status.</p>
 
     <figure class="shot">
-      <img src="assets/identy-myhires-board.jpg" width="1684" height="4023" alt="Design of the My Hires board through the HR lens: big-number tiles for open steps, due this week, and blocked steps; a roadblocks strip naming three waiting steps and how many days each has waited; one card per hire with chunky progress segments, every onboarding step and its state, milestone countdown chips, and Send reminder / Share status buttons; a Latest activity rail at the right" loading="lazy">
+      <img src="assets/identy-myhires-board.jpg" width="1912" height="5240" alt="Design of the My Hires board through the HR lens: big-number tiles for open steps, due this week, and blocked steps; an HR suspensions strip naming the two suspended employees and their dates; a roadblocks strip naming three waiting steps and how many days each has waited; one card per hire with chunky progress segments, every onboarding step and its state — offer packet, I-9, ID badge, background check, E-Verify, credentialing, health clearance, provisioning and equipment, parking, benefits, signatures, orientation seat — milestone countdown chips, and Send reminder / Share status buttons; a Latest activity rail at the right" loading="lazy">
       <figcaption><strong>The board, through the HR lens.</strong> One card per
       hire, progress as segments you can count, roadblocks with the wait in
       days — and the same board re-draws itself for IT, Employee Health, or a
@@ -119,7 +121,7 @@
     list you work a Monday morning from.</p>
 
     <figure class="shot">
-      <img src="assets/identy-myhires-readiness.jpg" width="1163" height="981" alt="Design of the readiness list: a Not ready list of nine hires, one line each with the name, the employee ID, and only the missing items with their states — drug screen not started, drug screen pending results, pay plan, job description, I-9, driver's license copy, MVR clearance, handbook and policies signatures, direct deposit setup — followed by a Ready list of two hires, each with a checkmark" loading="lazy">
+      <img src="assets/identy-myhires-readiness.jpg" width="1163" height="981" alt="Design of the readiness list: a Not ready list of nine hires, one line each with the name, the employee ID, and only the missing items with their states — drug screen not started, drug screen pending results, pay plan, job description, I-9, ID badge, driver's license copy, MVR clearance, handbook and policies signatures, direct deposit setup — followed by a Ready list of two hires, each with a checkmark" loading="lazy">
       <figcaption><strong>The readiness list.</strong> Not ready at the top,
       with only what is missing; ready at the bottom. One number per person —
       the ID they were issued the day they applied.</figcaption>
@@ -207,6 +209,163 @@
       the people in it.</figcaption>
     </figure>
 
+    <h2>The offices — Finance, Payroll, and Benefits each get a lens</h2>
+    <p>Not every lens belongs to somebody chasing steps. Three offices read
+    the same hires for the money facts — and each of them sees only its own
+    facts, because each of them is asked different questions.</p>
+
+    <h3>Finance — FTE and expense changes, by department</h3>
+    <p>Finance doesn&rsquo;t work the steps, so the steps aren&rsquo;t on
+    their board. Their lens is two tables and a period line: how the FTE
+    count moved in each department — where it started, how many were hired,
+    how many left, where it stands — and how salary and benefit expense moved
+    beside it. <strong>Finance sees FTE and expense changes by department —
+    nothing else</strong>: no step states, no health facts, no roadblocks.
+    The period is printed on the face of the tables, so the numbers never
+    float free of the month they describe.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-finance.jpg" width="1163" height="809" alt="Design of the Finance lens: a period line — December 2026 vs November 2026 — over two tables only: FTE changes by department (start FTE, hires, departures, FTE now, change; all departments 740.0 to 745.0) and salary and benefit expense changes by department (salary change, benefit expense change, total change; all departments +$57,275)" loading="lazy">
+      <figcaption><strong>The Finance lens.</strong> Two tables — FTE
+      movement and expense movement, by department, period printed on its
+      face — and nothing else on the board.</figcaption>
+    </figure>
+
+    <h3>Payroll — four questions per hire</h3>
+    <p>Payroll&rsquo;s questions arrive before the first paycheck does, and
+    there are four of them. Is the person getting a <strong>sign-on
+    bonus</strong>? Do they receive <strong>commission</strong>? Are they paid
+    an <strong>hourly wage</strong>, or a salary? And do they need a
+    <strong>pay card</strong>, or did they sign up for <strong>direct
+    deposit</strong>? The Payroll lens is one card per hire answering exactly
+    those — the bonus with its amount, the commission with its plan, the rate
+    or the salary, and the pay method, with &ldquo;pay card needed&rdquo;
+    flagged in the open instead of discovered on payday. It is the same fact
+    the board&rsquo;s direct-deposit step works from — one fact, two
+    surfaces, nobody keys it twice.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-payroll.jpg" width="1163" height="2318" alt="Design of the Payroll lens: one card per hire answering four questions — sign-on bonus (Daniel Kim: yes, $5,000; the rest no), commission (Tom Becker: yes, Facilities project plan; the rest no), pay basis (hourly rates or annual salaries), and pay method (direct deposit with a checkmark, or a Pay card needed flag for Priya Nair)" loading="lazy">
+      <figcaption><strong>The Payroll lens.</strong> Four questions per hire —
+      bonus, commission, hourly or salary, pay card or direct deposit —
+      answered on the card, before the first paycheck depends on them.</figcaption>
+    </figure>
+
+    <h3>Benefits — what they signed up for, and what it costs them</h3>
+    <p>The Benefits office needs the enrollment itself: <strong>which
+    programs</strong> each person has signed up for, <strong>when their
+    benefits become effective</strong>, and <strong>what amount will come out
+    of their paycheck</strong> — per program, and in total. And it needs the
+    exceptions written down like facts, not remembered like folklore. A
+    <strong>grandfathered</strong> arrangement — say, a 90% coverage plan at
+    $0 copay — carries its end date and what it reverts to, right on the
+    person&rsquo;s panel: <em>90% coverage, $0 copay until Dec 31, 2027 —
+    reverts to regular company plan options on Jan 1, 2028.</em> The
+    reversion counts down on the calendar before it lands, so nobody&rsquo;s
+    January paycheck is a surprise. People who haven&rsquo;t enrolled yet
+    say so plainly, with the date their coverage would take effect.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-benefits.jpg" width="1163" height="1274" alt="Design of the Benefits lens: one panel per hire listing the programs they signed up for, each with its effective date and the amount taken from each paycheck, and the total per paycheck; Elena Rodriguez's panel carries a highlighted grandfathered note — 90% coverage, $0 copay until Dec 31, 2027, reverting to regular company plan options on Jan 1, 2028; hires who have not enrolled yet say so plainly" loading="lazy">
+      <figcaption><strong>The Benefits lens.</strong> What each person signed
+      up for, when it takes effect, and what leaves each paycheck — with
+      special arrangements written down with the date they end and what they
+      revert to.</figcaption>
+    </figure>
+
+    <h2>Leave — its own team, its own dashboard</h2>
+    <p>At any company of size, leave is not run by Employee Health, and not
+    by whoever does general HR — <strong>leave is its own team</strong>, and
+    it gets its own lens. Its dashboard answers four questions, each with its
+    definition on its face: how many people are out on an absence that is
+    <strong>unpaid and unprotected</strong>; how many are <strong>out under
+    FMLA</strong>; of those FMLA leaves, <strong>how many are paid and how
+    many unpaid</strong>; and <strong>how many leaves are related to
+    workers&rsquo; comp</strong>. Under the numbers sits the team&rsquo;s own
+    list — who is out, the kind of leave, the dates, and a reason
+    <em>class</em>. The reason itself travels no further: supervisors and
+    notified roles see the absence and the dates — never the reason. The list
+    is honest about that on its face: the column is headed <em>Reason —
+    visible to Leave team only</em>.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-leave.jpg" width="1163" height="1185" alt="Design of the Leave dashboard: four tiles — 3 on unpaid, unprotected absence; 6 out under FMLA; FMLA paid 4, unpaid 2; 2 leaves related to workers' comp — over the Leave team's list of twelve people out, with leave kind, dates, status, pay, and a reason-class column headed Reason — visible to Leave team only" loading="lazy">
+      <figcaption><strong>The Leave dashboard.</strong> Four numbers the Leave
+      team answers for — unpaid and unprotected, FMLA, paid against unpaid,
+      workers&rsquo; comp — over the list of everyone out.</figcaption>
+    </figure>
+
+    <h3>The request form routes itself</h3>
+    <p>A leave starts with a form, and the form knows where it goes:
+    <strong>Employee &rarr; Leave team review &rarr; Approver &rarr;
+    Notifications sent</strong>. The routing strip is printed on the form
+    itself. The reason box is labelled with who will see it — the Leave team
+    and the approver — and who will not: notified roles get the dates, not
+    the reason. Intermittent leave — taken in pieces, hours at a time — is an
+    ordinary option on the form, not a special case somebody has to phone
+    about.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-leave-form.jpg" width="1163" height="615" alt="Design of the leave request form: employee, leave kind, start and end dates, an intermittent-leave option (taken in pieces, hours at a time), and a reason box labelled Seen only by the Leave team and the approver — never by notified roles; a routing strip at the bottom reads Employee, Leave team review, Approver, Notifications sent (supervisor sees dates only)" loading="lazy">
+      <figcaption><strong>The leave request form.</strong> The routing is
+      printed on the form: the reason is for the Leave team and the approver;
+      a supervisor is told the dates, never the reason.</figcaption>
+    </figure>
+
+    <h2>Workers&rsquo; comp — its own team, its own books</h2>
+    <p>A work injury opens a second book. The <strong>workers&rsquo; comp
+    team is separate from the Leave team and separate from Finance</strong> —
+    at most companies it sits under Benefits, but it keeps its own records,
+    and here it gets its own lens to match. For each person it tracks seven
+    plain answers: are they <strong>out on workers&rsquo; comp</strong>; has
+    the <strong>claim been approved</strong>; is the <strong>return-to-work
+    document</strong> on file; has the <strong>return-to-work drug
+    screen</strong> been processed; was the <strong>post-accident drug
+    screen</strong> done; has the <strong>return date been finalized</strong>;
+    and have the <strong>notifications been sent</strong>. Each is a check, or
+    the words <em>not yet</em> — a claim&rsquo;s whole state, readable at a
+    glance. The two teams&rsquo; books touch at exactly one point: the count
+    of leaves that came from a work injury.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-workers-comp.jpg" width="1163" height="362" alt="Design of the Workers' Comp dashboard: a table of four employees with seven checks each — out on workers' comp, claim approved, return-to-work document, return-to-work drug screen processed, post-accident drug screen, return date finalized, notifications sent — each answered with a checkmark or the words Not yet, under the line Workers' comp is its own team — separate from Leave and from Finance" loading="lazy">
+      <figcaption><strong>Workers&rsquo; comp.</strong> Its own team and its
+      own books: seven plain answers per claim, a check or a &ldquo;not
+      yet&rdquo; — no claim lives in somebody&rsquo;s email.</figcaption>
+    </figure>
+
+    <h2>The accounts follow the person — freezes and suspensions</h2>
+    <p>When somebody goes out on leave, their accounts shouldn&rsquo;t stay
+    live behind them — and shouldn&rsquo;t vanish, either. IT&rsquo;s board
+    carries a freeze queue: everyone who is out, their dates, and the state
+    of their account — frozen, waiting to freeze, or restore on return. IT
+    sees who is out and the dates — never the reason; their job is the
+    account, not the case. <strong>Freezing is reversible; it is not a
+    termination</strong>, and the queue says so on its face — a freeze lifts
+    at the return, and it shares nothing with offboarding&rsquo;s revocations
+    but the care.</p>
+    <p>Suspensions land in the same queue, labelled as what they are. A
+    suspension is its own state — not leave, not termination. IT freezes
+    access for the suspension dates; the supervisor sees their own
+    person&rsquo;s dates; the CEO&rsquo;s board carries the count, with names
+    and dates behind a button, in keeping with everything else at that
+    altitude. The reason stays with HR — it appears on no dashboard in the
+    building.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-it-freeze.jpg" width="1163" height="868" alt="Design of IT's freeze queue: people out on leave with their dates and account state — Frozen with a checkmark, a Freeze account button, or Restore on return — followed by a Suspended group whose accounts are frozen for the suspension dates; the caption reads IT sees who is out and the dates — never the reason. Freezing is reversible; it is not a termination" loading="lazy">
+      <figcaption><strong>IT&rsquo;s freeze queue.</strong> Who is out, the
+      dates, and the state of the account. Freezing is reversible; it is not
+      a termination — and the reason never travels with the name.</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-ceo-suspensions.jpg" width="1163" height="740" alt="Design of the CEO view of suspensions: a tile reading 2 Employees suspended with a Show names and dates button and the line Suspension is its own state — not leave, not termination. IT freezes access; the reason stays with HR — above the trends table and the collapsed roadblocks and hires buttons" loading="lazy">
+      <figcaption><strong>Suspensions, at CEO altitude.</strong> The count up
+      front, names and dates behind a button, the reason nowhere on the board
+      — it stays with HR.</figcaption>
+    </figure>
+
     <h2>Taking attendance — the institution picks the method</h2>
     <p>Orientation morning, a room full of new hires, and somebody has to mark
     who is actually there. My Hires offers three ways, and the institution
@@ -259,7 +418,7 @@
     access right from the card.</p>
 
     <figure class="shot">
-      <img src="assets/identy-myhires-offboarding.jpg" width="1359" height="1297" alt="Design of the offboarding board through the HR lens: one card per departing employee showing items returned (laptop, badge, keys), last day with a countdown, reason for leaving, exit interview state, accounts revoked count, final pay date, benefits end and COBRA notice state, knowledge transfer owner, and rehire eligibility" loading="lazy">
+      <img src="assets/identy-myhires-offboarding.jpg" width="1359" height="1344" alt="Design of the offboarding board through the HR lens: one card per departing employee showing items returned (laptop, badge, keys), last day with a countdown, reason for leaving, exit interview state, accounts revoked count, final pay date, benefits end and COBRA notice state, knowledge transfer owner, and rehire eligibility" loading="lazy">
       <figcaption><strong>Offboarding.</strong> Returns, revoked accounts, final
       pay, COBRA, and knowledge transfer — tracked with the same care on the
       way out as on the way in.</figcaption>
