@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Hires — New Hire Status Reports &amp; Dashboards — Vizsla OS</title>
-<meta name="description" content="My Hires is IDenty Pro&rsquo;s new-hire status report: one onboarding board seen through each role&rsquo;s lens — HR, IT, Employee Health, supervisors, finance, payroll, benefits, the CEO — with roadblocks named in plain words, a bare readiness list, license and I-9 dashboards, milestone countdowns, office lenses for Finance, Payroll, and Benefits, a Leave team dashboard whose routing hides the reason from notified roles, workers&rsquo; comp tracking, three ways to take orientation attendance, and the same care for offboarding. A design preview: specced, queued, honestly labelled.">
+<meta name="description" content="My Hires is IDenty Pro&rsquo;s new-hire status report — shipped in IDenty Pro v0.114: one onboarding board seen through each role&rsquo;s lens — HR, IT, Employee Health, supervisors, the CEO — with roadblocks named in plain words and every number printing its definition. The screens marked Live software are the real program running on demonstration data; the sections marked Design preview show designed surfaces still being built: the bare readiness list, the license and I-9 dashboards, the countdown calendar, office surfaces for Finance, Payroll, and Benefits, a Leave team dashboard, workers&rsquo; comp tracking, orientation attendance methods, and offboarding.">
 <link rel="stylesheet" href="style.css?v=5">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -72,11 +72,13 @@
   </div>
 
   <div class="preview-note">
-    <p><strong>Design preview — not a finished product.</strong> My Hires is
-    designed and fully specced (&sect;183 in the IDenty Pro build plan) and sits
-    in the build queue. It has not been built yet. Every screen below is an
-    interface design, drawn over fictional people at a fictional hospital, so
-    you can see exactly what is coming — and hold us to it.</p>
+    <p><strong>Live software — demonstration data.</strong> My Hires shipped
+    in IDenty Pro v0.114 (&sect;183 in the build plan) and is in service. The
+    screens on this page marked <em>Live software</em> are captures of the
+    real program, running on fictional people at a fictional hospital — no
+    real person&rsquo;s record is shown. The sections marked <em>Design
+    preview</em> are designed surfaces still being built, and they are
+    labelled as such where they stand.</p>
   </div>
 
   <article class="prose">
@@ -92,22 +94,22 @@
     people; the CEO sees the company picture.</p>
     <p>Every total is counted only over the hires and steps that lens is
     allowed to see — a lens never whispers a count of what it is hiding.
-    Payroll sees the pay setup; finance sees headcount and expense movement
-    by department, and nothing else.
-    Roadblocks are named in plain words, with the wait counted in days:
-    <em>waiting on Employee Health, day 6.</em> Countdowns ride on every card —
-    three days till orientation, seventy-eight days left in probation,
-    benefits enrollment opens in six hours — and a hire stays on the board
-    after day one, until every core milestone is met. Where a role does the
-    work, the action sits on the card itself: send the background check, assign
-    the account, send a reminder, share the status.</p>
+    Roadblocks are named in plain words, with the wait counted in days on
+    every step. Countdowns ride on the hire&rsquo;s own checklist — days till
+    orientation, days left in probation, the benefits window opening and
+    closing — and a hire stays on the board after day one, until every core
+    milestone is met. Where a role does the work, the action sits on the step
+    itself: assign the account, print the badge, record the clearance, send a
+    reminder.</p>
 
     <figure class="shot">
-      <img src="assets/identy-myhires-board.jpg" width="1912" height="5240" alt="Design of the My Hires board through the HR lens: big-number tiles for open steps, due this week, and blocked steps; an HR suspensions strip naming the two suspended employees and their dates; a roadblocks strip naming three waiting steps and how many days each has waited; one card per hire with chunky progress segments, every onboarding step and its state — offer packet, I-9, ID badge, background check, E-Verify, credentialing, health clearance, provisioning and equipment, parking, benefits, signatures, orientation seat — milestone countdown chips, and Send reminder / Share status buttons; a Latest activity rail at the right" loading="lazy">
-      <figcaption><strong>The board, through the HR lens.</strong> One card per
-      hire, progress as segments you can count, roadblocks with the wait in
-      days — and the same board re-draws itself for IT, Employee Health, or a
-      supervisor, showing each role only its own steps.</figcaption>
+      <img src="assets/identy-myhires-real-board.jpg" width="1425" height="2900" alt="The real My Hires board in IDenty Pro v0.114 through the HR lens, running on demonstration data: the lens banner naming the HR lens and the field classes it may see, view buttons for grid, kanban, calendar, list, and roster, then one panel per hire — Maya Torres first, with every institution step complete and only her own three tasks open (her I-9, her clinic call, her compliance courses), each step showing its state, its owning lens, its due date, and its days in stage, with Send Reminder buttons" loading="lazy">
+      <figcaption><strong>The board, through the HR lens — live software,
+      demonstration data.</strong> One panel per hire: every step, its state,
+      who owns it, when it is due, and how long it has waited. Maya Torres is
+      nearly done — what is left is hers. The same board re-draws itself for
+      IT, Employee Health, or a supervisor, showing each role only its own
+      steps.</figcaption>
     </figure>
 
     <h2>The readiness list — who is not ready, and only why</h2>
@@ -118,30 +120,70 @@
     its state in plain words: <em>drug screen (not started), pay plan, job
     description, I-9.</em> No progress bars, no dates, nothing else to read
     past. At the bottom: the ready — name, ID, and a checkmark. It is the
-    list you work a Monday morning from.</p>
+    list you work a Monday morning from. This bare list is still a design
+    preview — the shipped board above already carries every one of these
+    states per hire; the stripped-down list is being built.</p>
 
     <figure class="shot">
       <img src="assets/identy-myhires-readiness.jpg" width="1163" height="981" alt="Design of the readiness list: a Not ready list of nine hires, one line each with the name, the employee ID, and only the missing items with their states — drug screen not started, drug screen pending results, pay plan, job description, I-9, ID badge, driver's license copy, MVR clearance, handbook and policies signatures, direct deposit setup — followed by a Ready list of two hires, each with a checkmark" loading="lazy">
-      <figcaption><strong>The readiness list.</strong> Not ready at the top,
-      with only what is missing; ready at the bottom. One number per person —
-      the ID they were issued the day they applied.</figcaption>
+      <figcaption><strong>The readiness list — design preview.</strong> Not
+      ready at the top, with only what is missing; ready at the bottom. One
+      number per person — the ID they were issued the day they applied.</figcaption>
     </figure>
 
     <h2>The dashboard — the whole company at a glance</h2>
     <p>Executives don&rsquo;t need the granular detail, so for the CEO the
-    detail starts collapsed and the <strong>trends</strong> come first: how
-    this quarter compares to last quarter, and to the same quarter a year ago.
-    Every number prints its definition in small type right under it, so two
-    people reading the same tile are always reading the same number. And where
-    a figure would have to be invented — the shared cross-institution
-    benchmarks — the tile says <em>not connected</em> in plain words instead.</p>
+    hires start collapsed to names and start dates, and the
+    <strong>dashboard</strong> carries the story: how this quarter compares
+    to last quarter, and to the same quarter a year ago. Every number prints
+    its definition in small type right under it, so two people reading the
+    same tile are always reading the same number. Where a group is smaller
+    than five people, the comparison is withheld rather than shown — and
+    where a figure would have to be invented — the shared cross-institution
+    benchmarks — the tile says <em>not connected</em> in plain words
+    instead.</p>
 
     <figure class="shot">
-      <img src="assets/identy-myhires-ceo.jpg" width="1163" height="1123" alt="Design of the CEO dashboard: tiles for open positions (47), hires in flight (8), hires completed this quarter (23), average time to fill (38 days), orientation seats filled (83 percent on a sweep gauge), attrition (9.4 percent), a hires-by-department donut, and a shared-benchmarks tile reading Not connected; every tile carries its trend against last quarter and a year ago, and its definition in small type" loading="lazy">
-      <figcaption><strong>The CEO dashboard.</strong> Trends before detail:
-      this quarter against last quarter and a year ago, a definition under
-      every number, and an honest &ldquo;not connected&rdquo; where no honest
-      number exists yet.</figcaption>
+      <img src="assets/identy-myhires-real-ceo.jpg" width="1425" height="2048" alt="The real CEO lens in IDenty Pro v0.114, running on demonstration data: the eight hires collapsed to names and start dates, then the headline dashboard — time to fill 24.1 days with its definition printed under it and quarter trends with small groups withheld, attrition withheld, 0 open positions, 8 hires started, and four benchmark tiles reading Not connected with the reason printed under each" loading="lazy">
+      <figcaption><strong>The CEO view — live software, demonstration
+      data.</strong> The hires collapse to names and start dates; the
+      dashboard leads with time-to-fill — 24.1 days, definition printed under
+      it — with the comparisons withheld where the group is smaller than
+      five, and the shared benchmarks reading <em>not connected</em> until
+      their source lands.</figcaption>
+    </figure>
+
+    <h2>The working lenses — IT, Employee Health, and the supervisor</h2>
+    <p>The same board, three more ways. IT&rsquo;s lens carries only
+    IT&rsquo;s three steps per hire — account, badge, workstation — with the
+    doing of each on the step itself. Employee Health sees credentials, the
+    clearance, and the clinic call: James Okafor&rsquo;s credentials step
+    sits open at thirteen days in stage, because the license on file has
+    expired — the snag is named on the board, not buried in a file. And a
+    supervisor&rsquo;s lens is scoped before it is drawn: Linda Cho sees her
+    own hires and nobody else&rsquo;s.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-real-it.jpg" width="1425" height="2701" alt="The real IT lens in IDenty Pro v0.114, running on demonstration data: each hire's panel shows only IT's three steps — account assigned, badge printed, workstation ready — with Assign account, Print badge, and Mark workstation ready buttons beside Send Reminder" loading="lazy">
+      <figcaption><strong>The IT lens — live software, demonstration
+      data.</strong> Three steps per hire, and only IT&rsquo;s: the account,
+      the badge, the workstation — each with its own button.</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-real-health.jpg" width="1425" height="2719" alt="The real Employee Health lens in IDenty Pro v0.114, running on demonstration data: each hire's panel shows credentials current, health clearance recorded, and the clinic call, with Record clearance outcome buttons; James Okafor's credentials step is open at 13 days in stage" loading="lazy">
+      <figcaption><strong>The Employee Health lens — live software,
+      demonstration data.</strong> Credentials, clearance, and the clinic
+      call. James Okafor&rsquo;s credentials step is the one sitting open —
+      thirteen days in stage, in the open.</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-real-supervisor.jpg" width="1425" height="2500" alt="The real Supervisor lens in IDenty Pro v0.114, running on demonstration data: signed in as supervisor Linda Cho, the board shows only her own hires, each with the full step list — Maya Torres's steps nearly all complete, her own three tasks still open" loading="lazy">
+      <figcaption><strong>The Supervisor lens — live software, demonstration
+      data.</strong> Linda Cho&rsquo;s board holds her own hires only, with
+      the whole journey for each — a supervisor never sees another
+      team&rsquo;s people.</figcaption>
     </figure>
 
     <h2>Licenses, deadlines, and I-9s — the working dashboards</h2>
@@ -150,7 +192,10 @@
     applied — <strong>the applicant ID and the employee ID are one
     number</strong>, issued at application and never reissued at hire — so a
     name on any list matches the same name on every other list without a
-    lookup.</p>
+    lookup. These three dashboards are <strong>design previews</strong> —
+    designed and specced, not yet built; in the shipped software the same
+    facts live on the board&rsquo;s step ledger and the checklist&rsquo;s
+    countdowns.</p>
 
     <h3>Driver&rsquo;s license &amp; MVR audit — by department, down to the person</h3>
     <p>Everyone who drives for the organization needs a current license and
@@ -162,9 +207,9 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-mvr.jpg" width="1163" height="674" alt="Design of the driver's license and MVR audit: four departments with segmented progress — Patient Transport 14 of 17 current with one expired license flagged, Security 11 of 12, Facilities 9 of 9, Home Health 16 of 19 — and Patient Transport opened to show its people with names, IDs, license states and MVR states" loading="lazy">
-      <figcaption><strong>The license &amp; MVR audit.</strong> Progress by
-      department, exceptions in plain words, and one tap down to the
-      person.</figcaption>
+      <figcaption><strong>The license &amp; MVR audit — design
+      preview.</strong> Progress by department, exceptions in plain words,
+      and one tap down to the person.</figcaption>
     </figure>
 
     <h3>The countdown calendar</h3>
@@ -175,9 +220,11 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-calendar.jpg" width="1163" height="735" alt="Design of the countdown calendar for December 2026: a month grid with deadlines written on their days in plain words — benefits window closes on the 9th, orientation for 8 hires and I-9 final day for 2 hires on the 14th, drug screen results due on the 16th, handbook signatures due on the 18th, orientation for 3 hires on the 21st, and the license and MVR audit deadline on the 31st" loading="lazy">
-      <figcaption><strong>The countdown calendar.</strong> Deadlines written
-      on their days, in plain words — the crunch is visible before it
-      arrives.</figcaption>
+      <figcaption><strong>The countdown calendar — design preview.</strong>
+      Deadlines written on their days, in plain words — the crunch is visible
+      before it arrives. The countdowns themselves are already live on each
+      hire&rsquo;s own checklist, below; the month grid is the design
+      target.</figcaption>
     </figure>
 
     <h3>I-9 completion — fewest days left first</h3>
@@ -189,8 +236,8 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-i9-completion.jpg" width="1163" height="602" alt="Design of the I-9 completion list: new employees sorted fewest days left first — one on their final day, two with one day left, two with two days left, one with three — each row showing the name, job, employee ID, and start date, with the days-left chip at the right" loading="lazy">
-      <figcaption><strong>I-9 completion.</strong> Least time left at the
-      top, the sort stated on its face.</figcaption>
+      <figcaption><strong>I-9 completion — design preview.</strong> Least
+      time left at the top, the sort stated on its face.</figcaption>
     </figure>
 
     <h3>I-9 reverification — the same people, grouped three ways</h3>
@@ -204,15 +251,19 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-i9-reverify.jpg" width="1163" height="459" alt="Design of the I-9 reverification dashboard: group-by pills for By department, By manager, and By employee, with By department selected; four department rows each carrying a chip counting the people due for reverification in the next 45 days" loading="lazy">
-      <figcaption><strong>I-9 reverification.</strong> One set of facts,
-      three groupings — department, manager, employee — each one tap from
-      the people in it.</figcaption>
+      <figcaption><strong>I-9 reverification — design preview.</strong> One
+      set of facts, three groupings — department, manager, employee — each
+      one tap from the people in it.</figcaption>
     </figure>
 
     <h2>The offices — Finance, Payroll, and Benefits each get a lens</h2>
     <p>Not every lens belongs to somebody chasing steps. Three offices read
     the same hires for the money facts — and each of them sees only its own
-    facts, because each of them is asked different questions.</p>
+    facts, because each of them is asked different questions. These three
+    office surfaces are <strong>design previews</strong>: in the shipped
+    software, Benefits already works its orientation step on the board and
+    Finance reads the dashboard numbers; the fuller office boards below are
+    what those lenses grow into.</p>
 
     <h3>Finance — FTE and expense changes, by department</h3>
     <p>Finance doesn&rsquo;t work the steps, so the steps aren&rsquo;t on
@@ -226,9 +277,9 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-finance.jpg" width="1163" height="809" alt="Design of the Finance lens: a period line — December 2026 vs November 2026 — over two tables only: FTE changes by department (start FTE, hires, departures, FTE now, change; all departments 740.0 to 745.0) and salary and benefit expense changes by department (salary change, benefit expense change, total change; all departments +$57,275)" loading="lazy">
-      <figcaption><strong>The Finance lens.</strong> Two tables — FTE
-      movement and expense movement, by department, period printed on its
-      face — and nothing else on the board.</figcaption>
+      <figcaption><strong>The Finance lens — design preview.</strong> Two
+      tables — FTE movement and expense movement, by department, period
+      printed on its face — and nothing else on the board.</figcaption>
     </figure>
 
     <h3>Payroll — four questions per hire</h3>
@@ -246,9 +297,10 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-payroll.jpg" width="1163" height="2318" alt="Design of the Payroll lens: one card per hire answering four questions — sign-on bonus (Daniel Kim: yes, $5,000; the rest no), commission (Tom Becker: yes, Facilities project plan; the rest no), pay basis (hourly rates or annual salaries), and pay method (direct deposit with a checkmark, or a Pay card needed flag for Priya Nair)" loading="lazy">
-      <figcaption><strong>The Payroll lens.</strong> Four questions per hire —
-      bonus, commission, hourly or salary, pay card or direct deposit —
-      answered on the card, before the first paycheck depends on them.</figcaption>
+      <figcaption><strong>The Payroll lens — design preview.</strong> Four
+      questions per hire — bonus, commission, hourly or salary, pay card or
+      direct deposit — answered on the card, before the first paycheck
+      depends on them.</figcaption>
     </figure>
 
     <h3>Benefits — what they signed up for, and what it costs them</h3>
@@ -267,13 +319,15 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-benefits.jpg" width="1163" height="1274" alt="Design of the Benefits lens: one panel per hire listing the programs they signed up for, each with its effective date and the amount taken from each paycheck, and the total per paycheck; Elena Rodriguez's panel carries a highlighted grandfathered note — 90% coverage, $0 copay until Dec 31, 2027, reverting to regular company plan options on Jan 1, 2028; hires who have not enrolled yet say so plainly" loading="lazy">
-      <figcaption><strong>The Benefits lens.</strong> What each person signed
-      up for, when it takes effect, and what leaves each paycheck — with
-      special arrangements written down with the date they end and what they
-      revert to.</figcaption>
+      <figcaption><strong>The Benefits lens — design preview.</strong> What
+      each person signed up for, when it takes effect, and what leaves each
+      paycheck — with special arrangements written down with the date they
+      end and what they revert to.</figcaption>
     </figure>
 
     <h2>Leave — its own team, its own dashboard</h2>
+    <p><em>Design preview — the Leave module is &sect;185 in the build plan,
+    still being built.</em></p>
     <p>At any company of size, leave is not run by Employee Health, and not
     by whoever does general HR — <strong>leave is its own team</strong>, and
     it gets its own lens. Its dashboard answers four questions, each with its
@@ -290,9 +344,10 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-leave.jpg" width="1163" height="1185" alt="Design of the Leave dashboard: four tiles — 3 on unpaid, unprotected absence; 6 out under FMLA; FMLA paid 4, unpaid 2; 2 leaves related to workers' comp — over the Leave team's list of twelve people out, with leave kind, dates, status, pay, and a reason-class column headed Reason — visible to Leave team only" loading="lazy">
-      <figcaption><strong>The Leave dashboard.</strong> Four numbers the Leave
-      team answers for — unpaid and unprotected, FMLA, paid against unpaid,
-      workers&rsquo; comp — over the list of everyone out.</figcaption>
+      <figcaption><strong>The Leave dashboard — design preview.</strong>
+      Four numbers the Leave team answers for — unpaid and unprotected,
+      FMLA, paid against unpaid, workers&rsquo; comp — over the list of
+      everyone out.</figcaption>
     </figure>
 
     <h3>The request form routes itself</h3>
@@ -307,12 +362,15 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-leave-form.jpg" width="1163" height="615" alt="Design of the leave request form: employee, leave kind, start and end dates, an intermittent-leave option (taken in pieces, hours at a time), and a reason box labelled Seen only by the Leave team and the approver — never by notified roles; a routing strip at the bottom reads Employee, Leave team review, Approver, Notifications sent (supervisor sees dates only)" loading="lazy">
-      <figcaption><strong>The leave request form.</strong> The routing is
-      printed on the form: the reason is for the Leave team and the approver;
-      a supervisor is told the dates, never the reason.</figcaption>
+      <figcaption><strong>The leave request form — design preview.</strong>
+      The routing is printed on the form: the reason is for the Leave team
+      and the approver; a supervisor is told the dates, never the
+      reason.</figcaption>
     </figure>
 
     <h2>Workers&rsquo; comp — its own team, its own books</h2>
+    <p><em>Design preview — the workers&rsquo; comp module is &sect;186 in
+    the build plan, still being built.</em></p>
     <p>A work injury opens a second book. The <strong>workers&rsquo; comp
     team is separate from the Leave team and separate from Finance</strong> —
     at most companies it sits under Benefits, but it keeps its own records,
@@ -329,12 +387,16 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-workers-comp.jpg" width="1163" height="362" alt="Design of the Workers' Comp dashboard: a table of four employees with seven checks each — out on workers' comp, claim approved, return-to-work document, return-to-work drug screen processed, post-accident drug screen, return date finalized, notifications sent — each answered with a checkmark or the words Not yet, under the line Workers' comp is its own team — separate from Leave and from Finance" loading="lazy">
-      <figcaption><strong>Workers&rsquo; comp.</strong> Its own team and its
-      own books: seven plain answers per claim, a check or a &ldquo;not
-      yet&rdquo; — no claim lives in somebody&rsquo;s email.</figcaption>
+      <figcaption><strong>Workers&rsquo; comp — design preview.</strong> Its
+      own team and its own books: seven plain answers per claim, a check or
+      a &ldquo;not yet&rdquo; — no claim lives in somebody&rsquo;s
+      email.</figcaption>
     </figure>
 
     <h2>The accounts follow the person — freezes and suspensions</h2>
+    <p><em>Design preview — the freeze queue rides on the Leave module
+    (&sect;185), still being built. The badge printing and account steps it
+    works alongside are live on the board above.</em></p>
     <p>When somebody goes out on leave, their accounts shouldn&rsquo;t stay
     live behind them — and shouldn&rsquo;t vanish, either. IT&rsquo;s board
     carries a freeze queue: everyone who is out, their dates, and the state
@@ -354,16 +416,17 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-it-freeze.jpg" width="1163" height="868" alt="Design of IT's freeze queue: people out on leave with their dates and account state — Frozen with a checkmark, a Freeze account button, or Restore on return — followed by a Suspended group whose accounts are frozen for the suspension dates; the caption reads IT sees who is out and the dates — never the reason. Freezing is reversible; it is not a termination" loading="lazy">
-      <figcaption><strong>IT&rsquo;s freeze queue.</strong> Who is out, the
-      dates, and the state of the account. Freezing is reversible; it is not
-      a termination — and the reason never travels with the name.</figcaption>
+      <figcaption><strong>IT&rsquo;s freeze queue — design preview.</strong>
+      Who is out, the dates, and the state of the account. Freezing is
+      reversible; it is not a termination — and the reason never travels with
+      the name.</figcaption>
     </figure>
 
     <figure class="shot">
       <img src="assets/identy-myhires-ceo-suspensions.jpg" width="1163" height="740" alt="Design of the CEO view of suspensions: a tile reading 2 Employees suspended with a Show names and dates button and the line Suspension is its own state — not leave, not termination. IT freezes access; the reason stays with HR — above the trends table and the collapsed roadblocks and hires buttons" loading="lazy">
-      <figcaption><strong>Suspensions, at CEO altitude.</strong> The count up
-      front, names and dates behind a button, the reason nowhere on the board
-      — it stays with HR.</figcaption>
+      <figcaption><strong>Suspensions, at CEO altitude — design
+      preview.</strong> The count up front, names and dates behind a button,
+      the reason nowhere on the board — it stays with HR.</figcaption>
     </figure>
 
     <h2>Taking attendance — the institution picks the method</h2>
@@ -371,7 +434,11 @@
     who is actually there. My Hires offers three ways, and the institution
     chooses one in its settings. Whichever it picks, every check-in record
     keeps the method that was used — a paper signature and an app scan never
-    pretend to be the same thing.</p>
+    pretend to be the same thing. The institution&rsquo;s choice of method
+    and the check-ins themselves are live in the shipped software — they
+    feed the board&rsquo;s orientation step — and the sign-in sheet is
+    generated from the cohort roster; the room display below is a design
+    preview.</p>
 
     <h3>1. The paper sheet</h3>
     <p>The sign-in sheet generates itself from the class roster: names,
@@ -403,13 +470,15 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-attendance.jpg" width="1163" height="799" alt="Design of the attendance settings: three method pills — Paper sheet, Simple QR code, Rotating code — with the rotating code selected; the room display shows a large QR code inside a countdown ring with the words New code in 17s, beside an explanation of the high-security option" loading="lazy">
-      <figcaption><strong>The rotating code, on the room screen.</strong> A new
-      code every 30 seconds, scanned with the signed-in app. The institution
-      picks its method — paper, simple QR, or rotating — and every record
-      keeps the method used.</figcaption>
+      <figcaption><strong>The rotating code, on the room screen — design
+      preview.</strong> A new code every 30 seconds, scanned with the
+      signed-in app. The institution picks its method — paper, simple QR, or
+      rotating — and every record keeps the method used.</figcaption>
     </figure>
 
     <h2>On the way out — offboarding</h2>
+    <p><em>Design preview — offboarding is &sect;184 in the build plan,
+    still being built.</em></p>
     <p>When somebody leaves, the same board flips direction: get the laptop,
     badge, and keys back; close every account; land the final pay on the right
     date; end the benefits cleanly and get the COBRA notice out; and hand the
@@ -419,36 +488,42 @@
 
     <figure class="shot">
       <img src="assets/identy-myhires-offboarding.jpg" width="1359" height="1344" alt="Design of the offboarding board through the HR lens: one card per departing employee showing items returned (laptop, badge, keys), last day with a countdown, reason for leaving, exit interview state, accounts revoked count, final pay date, benefits end and COBRA notice state, knowledge transfer owner, and rehire eligibility" loading="lazy">
-      <figcaption><strong>Offboarding.</strong> Returns, revoked accounts, final
-      pay, COBRA, and knowledge transfer — tracked with the same care on the
-      way out as on the way in.</figcaption>
+      <figcaption><strong>Offboarding — design preview.</strong> Returns,
+      revoked accounts, final pay, COBRA, and knowledge transfer — tracked
+      with the same care on the way out as on the way in.</figcaption>
     </figure>
 
     <h2>The employee&rsquo;s own checklist</h2>
     <p>Staff get the board; the employee gets a checklist, in the same plain
-    words, on their own phone. Everything a step needs rides on the item
-    itself, so nobody has to go hunting through email to finish a task: the
-    I-9 item carries the list of acceptable documents, one tap away; the
-    clinic item carries the phone number to call and the e-passport number to
-    quote; the courses are named, not numbered. There is a leaving version
-    too — knowledge-transfer notes, what to return and where, when the final
-    pay stub appears, and the day coverage ends.</p>
+    words. Everything a step needs rides on the item itself, so nobody has to
+    go hunting through email to finish a task: the I-9 item carries the list
+    of acceptable documents, one tap away; the clinic item carries the phone
+    number to call and the e-passport number to quote; the courses are named,
+    not numbered. Under the tasks, the countdowns run in the same plain
+    words — orientation day, the first day, the end of probation, the
+    benefits window opening and closing.</p>
 
-    <figure class="shot narrow">
-      <img src="assets/identy-myhires-checklist.jpg" width="1000" height="6725" alt="Design of the employee checklist on a phone: a starting-a-job list (sign the offer letter, complete the I-9 with a link to the list of acceptable documents, call the clinic at the printed number quoting the printed e-passport number, complete three named compliance courses, pick up badge and parking permit) with a next-due banner and chunky progress segments, followed by the leaving-a-job version of the same list" loading="lazy">
-      <figcaption><strong>The employee&rsquo;s own checklist.</strong> Plain
-      words, the number to call and the number to quote printed on the item
-      itself — for starting a job and for leaving one.</figcaption>
+    <figure class="shot">
+      <img src="assets/identy-myhires-real-checklist.jpg" width="1440" height="900" alt="The real employee checklist in IDenty Pro v0.114, running on demonstration data: Maya Torres's My onboarding panel with her three open tasks — complete your I-9 with a link to the lists of acceptable documents; call the clinic to set up your appointment, showing the clinic's name and phone number and her e-passport number; complete your compliance courses, naming HIPAA Basics, Hand Hygiene, and Fire Safety Basics — over plain-words status lines: orientation day has passed, your first day has passed, 84 days till the end of probation, 31 days till benefits enrollment closing, 1 day till benefits enrollment opening" loading="lazy">
+      <figcaption><strong>The employee&rsquo;s own checklist — live software,
+      demonstration data.</strong> Maya Torres&rsquo;s own view: her three
+      open tasks, the clinic&rsquo;s number and her e-passport number printed
+      on the item itself, and her countdowns underneath — 84 days till the
+      end of probation, the benefits window opening in a day and closing in
+      31.</figcaption>
     </figure>
 
     <h2>Where this stands</h2>
-    <p>My Hires is &sect;183 in the <a href="identy-pro.html">IDenty Pro</a>
-    build plan: fully specced, with its acceptance tests written, and queued
-    behind the work currently on the bench. When it ships, this page will say
-    so, and these designs will be replaced by captures of the real build —
-    the same deal as every other page here. Until then, the honest label
-    stays on top: <strong>design preview</strong>. The full picture of what
-    IDenty Pro does and doesn&rsquo;t do yet is on the
+    <p>My Hires shipped as &sect;183 in <a href="identy-pro.html">IDenty
+    Pro</a> v0.114 and is in service. The board, the lenses, the CEO
+    dashboard, and the employee checklist on this page are the real software
+    running on demonstration data. Still in design, and labelled as previews
+    where they stand: the bare readiness list, the license &amp; MVR and I-9
+    dashboards, the countdown calendar grid, the Finance, Payroll, and
+    Benefits office surfaces, Leave (&sect;185), workers&rsquo; comp
+    (&sect;186), the account freeze queue, the attendance room display, and
+    offboarding (&sect;184). The full picture of what IDenty Pro does and
+    doesn&rsquo;t do yet is on the
     <a href="compare.html">comparison chart</a>.</p>
   </article>
 </main>
