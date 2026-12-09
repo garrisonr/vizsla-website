@@ -110,6 +110,46 @@ figure.shot{margin:1.8rem 0; }
 figure.shot img{width:100%; height:auto; border:1px solid var(--line); border-radius:1rem; display:block}
 figure.shot figcaption{color:var(--ink-muted); font-size:.92rem; margin-top:.5rem}
 
+/* presentation frame (Fjora steal, 2026-12-08): a hero screenshot floats in a
+   soft gradient void over its own giant ghosted name, the name repeated in big
+   display type at the corner. Decoration only — the ghost is a pseudo-element
+   and the corner name is aria-hidden; the caption stays outside the stage, so
+   real content and its contrast are untouched. The void is mixed from the
+   site palette variables, so light and dark seats wear it unchanged. */
+figure.shot.showframe .sf-stage{
+  position:relative; overflow:hidden; border-radius:1.4rem;
+  padding:clamp(2.4rem,6%,3.8rem) clamp(1rem,5%,3rem) clamp(3.4rem,8%,4.8rem);
+  border:1px solid var(--line);
+  background:
+    radial-gradient(120% 90% at 18% 0%, color-mix(in srgb, var(--russet) 16%, transparent), transparent 60%),
+    linear-gradient(155deg, color-mix(in srgb, var(--chip) 85%, var(--bg-raise)), var(--bg) 58%, color-mix(in srgb, var(--ink) 12%, var(--bg)));
+}
+figure.shot.showframe .sf-stage::before{
+  content:attr(data-ghost);
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-display); font-weight:900; text-transform:uppercase;
+  font-size:clamp(4rem,15vw,11rem); letter-spacing:.04em; white-space:nowrap;
+  color:var(--ink); opacity:.07; pointer-events:none;
+}
+figure.shot.showframe .sf-stage img{
+  position:relative; z-index:1; width:88%; margin:0 auto;
+  border:1px solid color-mix(in srgb, var(--ink) 18%, transparent);
+  box-shadow:0 1.2rem 2.6rem rgba(20,12,4,.28), 0 .3rem .9rem rgba(20,12,4,.18);
+}
+@media (prefers-reduced-motion: no-preference){
+  figure.shot.showframe .sf-stage img{animation:sf-float 7s ease-in-out infinite alternate}
+  @keyframes sf-float{from{transform:translateY(-4px)} to{transform:translateY(5px)}}
+}
+figure.shot.showframe .sf-name{
+  position:absolute; left:1.1rem; bottom:.7rem; z-index:2;
+  font-family:var(--font-display); font-weight:650; line-height:1;
+  font-size:clamp(1.5rem,3.6vw,2.3rem); color:var(--ink); opacity:.88;
+}
+@media (max-width:40rem){
+  figure.shot.showframe .sf-stage{padding:2rem .8rem 3.1rem}
+  figure.shot.showframe .sf-stage img{width:94%}
+}
+
 /* principles list */
 .principles{list-style:none; padding:0; margin:1.2rem 0 2rem; display:grid; gap:1rem}
 .principles li{background:var(--bg-raise); border:1px solid var(--line); border-radius:1rem; padding:1.05rem 1.2rem; max-width:52rem}
