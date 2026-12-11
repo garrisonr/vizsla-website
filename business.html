@@ -158,6 +158,20 @@
       sent. A denied claim says <strong>Denied</strong> in plain words,
       with its basis &mdash; and no drug-screen result value exists
       anywhere in it, only states and dates. Shipped in v0.133.</li>
+      <li><strong>Engagement surveys &amp; pulse</strong> &mdash; pulse
+      and lifecycle surveys whose anonymity is structural: no person,
+      session, or IP column exists on the response tables to leak.
+      Participation is token-counted, every slice &mdash; including
+      cross-tab intersection cells &mdash; is suppressed below a floor
+      of five, and comments come back pooled and shuffled. There is no
+      identified mode. Shipped in v0.134.</li>
+      <li><strong>Classification at authoring</strong> &mdash; sensitive
+      facts are classified when they are written, not guessed later
+      from their wording; older records were migrated at boot, and an
+      old attestation that can no longer be proved unambiguous is
+      downgraded honestly instead of verified. Shipped in v0.136. The
+      inclusion counting built on top of it is still frozen, not
+      shipped.</li>
       <li><strong>Payroll</strong> &mdash; the calculation done in-house
       from the same records; only the money movement crosses to a payment
       engine, because that&rsquo;s banking, not software rent.</li>
