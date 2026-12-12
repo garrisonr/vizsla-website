@@ -83,6 +83,41 @@
   </div>
 
   <article class="prose">
+    <h2>The class at a glance — overview first, detail on tap</h2>
+    <p>The first board showed every hire, every step, and a reminder button
+    on every row, all at once. Honest, complete — and too much to read. The
+    redesign starts broad: one card per hire, <strong>blocked first</strong>,
+    then at risk, then ready, each card carrying only the start date, a
+    word-and-color status chip, a progress bar with the count in words, and
+    the single next step with who owns it and how long it has waited. Big
+    type, plain labels, strong contrast. Tap a person and you drill into
+    their detail; there, <strong>Prev and Next arrows</strong> (the arrow
+    keys work too) flip from hire to hire, so working a whole class never
+    means going back to the list. Open steps group by who they are waiting
+    on, completed steps collapse away, and a reminder button appears only
+    where a reminder can actually do something — not on every row.</p>
+    <p><strong>Where this stands, honestly:</strong> the redesign is built
+    and test-green in a development clone, running on the demonstration
+    data below. It has <em>not</em> merged into the shipped program yet —
+    it queues behind two earlier pieces of work — so the live board further
+    down this page is still what runs today.</p>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-overview-redesign.png" width="1440" height="1000" alt="The redesigned My Hires overview through the HR lens, demonstration data: four large counts — 8 new hires, 4 blocked and overdue, 2 at risk, 0 ready — then one card per hire, blocked first, each with name, ID, start date, a Blocked or At risk chip in words and color, a progress bar with steps done counted, and the next step with its owner and days overdue" loading="lazy">
+      <figcaption><strong>The overview — redesign, demonstration data, not
+      yet merged.</strong> Blocked hires first, one card each: status in
+      words and color, progress counted, and the one next step that matters,
+      with who owns it. Tap a card to drill in.</figcaption>
+    </figure>
+
+    <figure class="shot">
+      <img src="assets/identy-myhires-detail-redesign.png" width="1440" height="1000" alt="The redesigned My Hires person detail for Grace Liu, demonstration data: All hires, Prev, and Next buttons with a Hire 1 of 8 counter noting arrow keys work too; her Blocked chip, progress bar, 11 of 17 steps done with 6 still open; open steps grouped under Waiting on HR, Waiting on Recruiting, and Waiting on Employee Health, each with its overdue count and only the actions that apply, including Send reminder where a reminder is actionable" loading="lazy">
+      <figcaption><strong>One hire, in detail — redesign, demonstration
+      data, not yet merged.</strong> Prev and Next flip through the class;
+      open steps group by who they wait on; reminders sit only where they
+      can help.</figcaption>
+    </figure>
+
     <h2>One board, every role&rsquo;s own slice</h2>
     <p>Onboarding is a dozen small jobs owned by a dozen different people: the
     offer packet, the background check, E-Verify, credentialing, the health
@@ -533,7 +568,10 @@
     and v0.119 surfaces are still design frames — real captures have not
     replaced them yet. Still in design, and labelled as previews where
     they stand: workers&rsquo; comp (&sect;186) and the
-    attendance room display. The full picture of what IDenty Pro does
+    attendance room display. The overview-first redesign at the top of
+    this page is built and test-green in a development clone and merges
+    behind earlier queued work; until it lands, the board shown below it
+    is the shipped face. The full picture of what IDenty Pro does
     and doesn&rsquo;t do yet is on the
     <a href="compare.html">comparison chart</a>.</p>
   </article>
