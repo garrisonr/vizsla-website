@@ -1,146 +1,71 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IDenty Pro — Vizsla OS</title>
-<meta name="description" content="The Vizsla shelf for organizations: IDenty Pro, the lifelong person record institutions share instead of re-keying — and an honest account of why the big HR platforms (Workday, UKG) are broken, with real screenshots of the working build. Plus a self-hosted newsletter tool.">
-<link rel="stylesheet" href="style.css?v=5">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<script>if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('v3-armed');}if(new URLSearchParams(location.search).has('stage')){document.documentElement.classList.add('v3-qa');}</script>
-<style>
-  .vp-join{
-    background:var(--bg-raise); border:1px solid var(--line); border-radius:1.25rem;
-    padding:1.6rem 1.7rem 1.4rem; margin:1.6rem 0 2.2rem; max-width:46rem;
-    box-shadow:0 1px 2px rgba(38,32,26,.05), 0 12px 32px -18px rgba(38,32,26,.28);
-  }
-  @media (prefers-color-scheme:dark){
-    .vp-join{box-shadow:0 1px 2px rgba(0,0,0,.4), 0 12px 32px -18px rgba(0,0,0,.7)}
-  }
-  .vp-join h3{font-family:var(--font-display); font-size:1.5rem; margin:.1rem 0 .4rem}
-  .vp-join .vp-sub{color:var(--ink-muted); margin:0 0 1.1rem; font-size:1.02rem}
-  .vp-join label{
-    display:block; font-family:var(--font-ui); font-weight:600; font-size:.92rem;
-    margin:0 0 .9rem;
-  }
-  .vp-join input{
-    display:block; width:100%; box-sizing:border-box; margin-top:.35rem;
-    font-family:var(--font-ui); font-size:1.05rem; color:var(--ink);
-    background:var(--bg); border:1px solid var(--line); border-radius:.75rem;
-    padding:.75rem 1rem;
-  }
-  .vp-join input:focus{outline:3px solid var(--russet); outline-offset:1px; border-color:var(--russet)}
-  .vp-join .vp-opt{font-weight:400; color:var(--ink-muted); font-size:.85rem}
-  .vp-join button{
-    font-family:var(--font-ui); font-size:1.05rem; font-weight:650; cursor:pointer;
-    background:var(--russet); color:#fff; border:none; border-radius:999px;
-    padding:.8rem 1.9rem; margin-top:.2rem;
-  }
-  .vp-join button:hover{background:var(--russet-deep)}
-  @media (prefers-color-scheme:dark){ .vp-join button{color:#241708} }
-  .vp-join .vp-promises{
-    list-style:none; margin:1.2rem 0 0; padding:1rem 0 0; border-top:1px solid var(--line);
-    font-family:var(--font-ui); font-size:.95rem; color:var(--ink-muted);
-    display:grid; gap:.4rem;
-  }
-  .vp-join .vp-promises strong{color:var(--ink)}
-  .vp-hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden}
-</style>
-<style>
-.wk-hero{text-align:center;padding:2.5rem 1rem 1rem}.wk-hero h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:.2rem 0}
-.wk-doors{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin:1.4rem 0}
-.wk-doors button{font:inherit;font-weight:700;padding:.8rem 1.3rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-raise);color:var(--ink);cursor:pointer}
-.wk-doors button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.wk-meta{text-align:center;color:var(--ink-muted)}
-.wk-step{max-width:62rem;margin:2.5rem auto;padding:0 1rem}
-.wk-step img{width:100%;height:auto;border-radius:1.4rem;box-shadow:0 24px 60px -24px rgba(0,0,0,.45)}
-.wk-step h2{font-size:clamp(1.6rem,3.5vw,2.4rem);margin:.4rem 0}
-.wk-kicker{letter-spacing:.14em;text-transform:uppercase;font-weight:800;font-size:.8rem;color:var(--russet)}
-.wk-pill{display:inline-block;background:var(--ink);color:var(--bg);border-radius:999px;padding:.45rem 1rem;font-weight:650;font-size:.92rem}
-.wk-links{text-align:center;padding:2rem 1rem 3rem}.wk-links a{font-weight:700}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IDenty Pro — IDenty Pro walkthrough</title><meta name="description" content="A walkthrough of IDenty Pro in one workplace: hiring, the daily job, pay, badges, evaluation, exit and retirement — with honest labels for what is shipped and what is designed.">
+<link rel="stylesheet" href="style.css?v=5"><link rel="icon" href="assets/favicon.png"><style>
+*{box-sizing:border-box}body{margin:0}
+.w{--ink:#1d1a16;--mut:#5c554b;--acc:#b34a12;--acc2:#e07a2f;--bg:#fff8ee;--card:#ffffff;--line:#e8dcc8;
+background:radial-gradient(1100px 520px at 85% -80px,color-mix(in srgb,var(--acc2) 26%,transparent),transparent 60%),radial-gradient(900px 500px at -10% 30%,color-mix(in srgb,var(--acc) 14%,transparent),transparent 55%),var(--bg);color:var(--ink);font-family:ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif}
+.w a{color:var(--acc);font-weight:700}
+.hero{max-width:72rem;margin:0 auto;padding:3.2rem 1.2rem 1rem;text-align:center}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-weight:800;font-size:.82rem;color:var(--acc)}
+.hero h1{font-size:clamp(2.5rem,6vw,4.4rem);line-height:1.02;margin:.3rem 0}
+.hero p{font-size:1.18rem;line-height:1.55;color:var(--mut);max-width:46rem;margin:1rem auto}
+.themebar{display:inline-flex;gap:.55rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;font-weight:700;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
+.sw{width:1.35rem;height:1.35rem;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.cast{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin:1.4rem auto}
+.cast div{background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:.8rem 1.1rem;text-align:left;min-width:12rem;box-shadow:0 14px 34px -24px rgba(0,0,0,.4)}
+.cast b{display:block;font-size:1.05rem}.cast span{color:var(--mut)}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.1rem;max-width:72rem;margin:1.5rem auto;padding:0 1.2rem}
+.door{display:block;text-decoration:none;color:var(--ink)!important;border-radius:1.6rem;padding:1.6rem;border:1px solid var(--line);background:linear-gradient(160deg,var(--card),color-mix(in srgb,var(--acc2) 12%,var(--card)));box-shadow:0 24px 50px -30px rgba(0,0,0,.45);transition:transform .18s}
+.door:hover{transform:translateY(-4px)}@media(prefers-reduced-motion:reduce){.door{transition:none}}
+.door h2{margin:.2rem 0;font-size:1.7rem}.door p{color:var(--mut);line-height:1.5}.door ul{padding-left:1.1rem;line-height:1.65;color:var(--mut)}
+.door .go{font-weight:800;color:var(--acc);font-size:1.05rem}
+main.arc{max-width:72rem;margin:0 auto;padding:0 1.2rem 3rem}
+.step{display:grid;grid-template-columns:1fr 1.25fr;gap:1.6rem;align-items:start;margin:2.6rem 0}
+@media(max-width:820px){.step{grid-template-columns:1fr}}
+.kick{letter-spacing:.14em;text-transform:uppercase;font-weight:800;font-size:.8rem;color:var(--acc)}
+.step h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin:.35rem 0;line-height:1.12}
+.step .lede{font-size:1.12rem;line-height:1.6;color:var(--mut)}
+.pill{display:inline-block;background:var(--ink);color:var(--bg);border-radius:999px;padding:.5rem 1rem;font-weight:650;font-size:.92rem;line-height:1.35}
+.ui{background:var(--card);border:1px solid var(--line);border-radius:1.5rem;overflow:hidden;box-shadow:0 30px 60px -32px rgba(0,0,0,.5)}
+.ui .bar{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.85rem 1.15rem;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:800}
+.ui .bar small{font-weight:650;opacity:.92}
+.ui .body{padding:1.1rem 1.15rem;display:grid;gap:.75rem}
+.row{display:flex;justify-content:space-between;gap:1rem;align-items:center;background:color-mix(in srgb,var(--acc2) 7%,var(--card));border:1px solid var(--line);border-radius:.9rem;padding:.7rem .9rem;line-height:1.4}
+.row b{font-size:1rem}.row span{color:var(--mut);display:block;font-size:.94rem}
+.tag{flex:none;font-weight:800;font-size:.82rem;border-radius:999px;padding:.32rem .7rem;background:color-mix(in srgb,var(--acc) 14%,#fff);color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 35%,#fff)}
+.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:.65rem 1.25rem;font-weight:800}
+.btn.ghost{background:transparent;color:var(--acc);border:2px solid var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:.98rem}th,td{text-align:left;padding:.55rem .5rem;border-bottom:1px solid var(--line)}th{color:var(--mut);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.meter{height:.8rem;border-radius:999px;background:color-mix(in srgb,var(--acc2) 18%,#fff);overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.note{font-size:.95rem;color:var(--mut);line-height:1.55}
+.sect{margin:3.4rem 0 0}.sect>h2{font-size:clamp(2rem,4vw,3rem);margin:.3rem 0}.sect>p{font-size:1.13rem;color:var(--mut);line-height:1.6;max-width:48rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1.1rem;margin-top:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:1.3rem;box-shadow:0 22px 46px -32px rgba(0,0,0,.45)}
+.card h3{margin:.15rem 0 .5rem;font-size:1.35rem}.card p{color:var(--mut);line-height:1.55}
+.card .rows{display:grid;gap:.55rem;margin:.9rem 0}
+.retire{background:linear-gradient(150deg,var(--acc),var(--acc2));color:#fff;border-radius:1.8rem;padding:2.2rem;text-align:center;box-shadow:0 34px 64px -30px rgba(0,0,0,.55)}
+.retire h2{font-size:clamp(2rem,4.5vw,3.2rem);margin:.3rem 0}.retire p{font-size:1.15rem;line-height:1.6;max-width:40rem;margin:.8rem auto}
+.links{text-align:center;padding:2.4rem 1rem;line-height:2}
+.mock{font-size:.88rem;color:var(--mut);text-align:center;padding:0 1rem}
 </style></head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Vizsla OS — home">
-      <img src="assets/vizsla-mark.jpg" width="38" height="38" alt="">
-      <span class="wordmark">VIZSLA</span>
-    </a>
-    <nav class="main navdesk" aria-label="Main">
-      <ul>
-        <li><a href="business.html">Business Home</a></li>
-        <li><a href="identy-pro.html" aria-current="page">IDenty Pro</a></li>
-        <li><a href="my-hires.html">My Hires</a></li>
-        <li><a href="job-catalog.html">Job Catalog &amp; Pay Data</a></li>
-        <li><a href="why-identy.html">Why?</a></li>
-        <li><a href="ai.html">AI</a></li>
-        <li><a href="compare.html">Comparison</a></li>
-        <li><a href="jobs-compare.html">Recruiting/Job Boards</a></li>
-        <li><a href="compliance.html">Compliance Libraries</a></li>
-        <li><a href="index.html">For Consumers</a></li>
-      </ul>
-    </nav>
-    <details class="navmob">
-      <summary>Menu</summary>
-      <nav class="main mainmob" aria-label="Main">
-        <ul>
-        <li><a href="business.html">Business Home</a></li>
-        <li><a href="identy-pro.html" aria-current="page">IDenty Pro</a></li>
-        <li><a href="my-hires.html">My Hires</a></li>
-        <li><a href="job-catalog.html">Job Catalog &amp; Pay Data</a></li>
-        <li><a href="why-identy.html">Why?</a></li>
-        <li><a href="ai.html">AI</a></li>
-        <li><a href="compare.html">Comparison</a></li>
-        <li><a href="jobs-compare.html">Recruiting/Job Boards</a></li>
-        <li><a href="compliance.html">Compliance Libraries</a></li>
-        <li><a href="index.html">For Consumers</a></li>
-      </ul>
-      </nav>
-    </details>
-  </div>
-</header>
-
-<main id="main">
-<div class="wk-hero"><p class="eyebrow">For Businesses</p><h1>One record. One person.<br>Remembered.</h1>
-<p style="max-width:44rem;margin:1rem auto;font-size:1.15rem">IDenty Pro follows one person from the first application to the retirement card a decade later. Pick an industry and walk the whole arc — twelve screens, real requirements, honest labels on every step: what is shipped, what is designed, what is still merging.</p>
-<div class="wk-doors" role="group" aria-label="Industry"><button data-ind="auto" aria-pressed="true">Auto sales + service</button><button data-ind="clinic" aria-pressed="false">Health clinic</button><button data-ind="bank" aria-pressed="false">Banking</button><button data-ind="school" aria-pressed="false">Elementary school</button></div><p class="wk-meta" id="wkMeta"></p></div><section class="wk-step"><p class="wk-kicker">Step 1 of 12</p><h2>The hiring manager requests a job</h2><p>Forty seconds, requirements declared up front.</p>
-<img data-step="01" src="assets/walkthrough/walkthrough-auto-01.jpg" alt="Walkthrough step 1: The hiring manager requests a job" loading="lazy">
-<p><span class="wk-pill">Designed staging on the shipped My Hires spine</span></p></section><section class="wk-step"><p class="wk-kicker">Step 2 of 12</p><h2>HR reviews and routes approvals</h2><p>Stamped, routed, and it escalates itself — no chasing by email.</p>
-<img data-step="02" src="assets/walkthrough/walkthrough-auto-02.jpg" alt="Walkthrough step 2: HR reviews and routes approvals" loading="lazy">
-<p><span class="wk-pill">Designed staging on the shipped My Hires spine</span></p></section><section class="wk-step"><p class="wk-kicker">Step 3 of 12</p><h2>Sealed screening, explained first</h2><p>Legal and preferred name, date of birth, Social Security number — collected, then sealed. None of it is revealed to the company unless a department asks to interview, and only that department sees it. Not a fit for one department? Others can still consider you, separately. Incorrect information means immediate disqualification. Worked here before? Your existing record is kept and continued.</p>
-<img data-step="03" src="assets/walkthrough/walkthrough-auto-03.jpg" alt="Walkthrough step 3: Sealed screening, explained first" loading="lazy">
-<p><span class="wk-pill">Designed concept — not yet shipped; builds on the shipped disclosure receipt and qualification law</span></p></section><section class="wk-step"><p class="wk-kicker">Step 4 of 12</p><h2>The candidate applies</h2><p>Both names, sealed fields masked, other departments opt-in.</p>
-<img data-step="04" src="assets/walkthrough/walkthrough-auto-04.jpg" alt="Walkthrough step 4: The candidate applies" loading="lazy">
-<p><span class="wk-pill">Designed concept — not yet shipped</span></p></section><section class="wk-step"><p class="wk-kicker">Step 5 of 12</p><h2>Review, one by one</h2><p>Identities stay sealed; qualifications speak first.</p>
-<img data-step="05" src="assets/walkthrough/walkthrough-auto-05.jpg" alt="Walkthrough step 5: Review, one by one" loading="lazy">
-<p><span class="wk-pill">Designed; qualification and named-reason exclusion shipped</span></p></section><section class="wk-step"><p class="wk-kicker">Step 6 of 12</p><h2>Rank by a declared yardstick</h2><p>Experience, education, or both — declared first, arithmetic shown. No invented person-score.</p>
-<img data-step="06" src="assets/walkthrough/walkthrough-auto-06.jpg" alt="Walkthrough step 6: Rank by a declared yardstick" loading="lazy">
-<p><span class="wk-pill">Designed; declared-criteria arithmetic only</span></p></section><section class="wk-step"><p class="wk-kicker">Step 7 of 12</p><h2>In their own words</h2><p>Essay answers, and a human button: “This looks like AI — please answer again in your own words. Audio welcome.” No detector verdict; a person asks, a person decides.</p>
-<img data-step="07" src="assets/walkthrough/walkthrough-auto-07.jpg" alt="Walkthrough step 7: In their own words" loading="lazy">
-<p><span class="wk-pill">Designed concept</span></p></section><section class="wk-step"><p class="wk-kicker">Step 8 of 12</p><h2>Onboarding</h2><p>Offer signed in the record, documents auto-filed, provisioning and orientation on one checklist.</p>
-<img data-step="08" src="assets/walkthrough/walkthrough-auto-08.jpg" alt="Walkthrough step 8: Onboarding" loading="lazy">
-<p><span class="wk-pill">Shipped spine — My Hires</span></p></section><section class="wk-step"><p class="wk-kicker">Step 9 of 12</p><h2>Active employment</h2><p>Preferred-name badge, credentials current, declared leaderboards only.</p>
-<img data-step="09" src="assets/walkthrough/walkthrough-auto-09.jpg" alt="Walkthrough step 9: Active employment" loading="lazy">
-<p><span class="wk-pill">Shipped record; leaderboards in clone, merge pending</span></p></section><section class="wk-step"><p class="wk-kicker">Step 10 of 12</p><h2>The annual evaluation</h2><p>The year is already gathered. No ambush, no blank-page panic.</p>
-<img data-step="10" src="assets/walkthrough/walkthrough-auto-10.jpg" alt="Walkthrough step 10: The annual evaluation" loading="lazy">
-<p><span class="wk-pill">Designed surface on shipped record machinery</span></p></section><section class="wk-step"><p class="wk-kicker">Step 11 of 12</p><h2>The exit interview</h2><p>Final pay never hostage, documents exported, alumni opt-in.</p>
-<img data-step="11" src="assets/walkthrough/walkthrough-auto-11.jpg" alt="Walkthrough step 11: The exit interview" loading="lazy">
-<p><span class="wk-pill">Shipped spine — offboarding</span></p></section><section class="wk-step"><p class="wk-kicker">Step 12 of 12</p><h2>Ten years later, still thanked</h2><p>“You were here for 10 years. We still thank you. Happy holidays.” A printed card, signed for real.</p>
-<img data-step="12" src="assets/walkthrough/walkthrough-auto-12.jpg" alt="Walkthrough step 12: Ten years later, still thanked" loading="lazy">
-<p><span class="wk-pill">Designed; postcard studio print-ready in clone, merge pending; alumni consent shipped</span></p></section><div class="wk-links"><p><a href="identy-inside.html">Inside IDenty Pro — the full feature gallery →</a></p>
-<p><a href="compare.html">The comparison chart, row by row →</a> · <a href="why-identy.html">Why we built it →</a> · <a href="my-hires.html">My Hires →</a></p>
-<p>Free and open source. In active development — no download yet, honestly. Every person and organization in these walkthroughs is fictional.</p></div>
-</main>
-<footer class="site"><div class="wrap">
-<p class="disclaimer">Vizsla OS is an independent, open-source project. It has no corporate or organizational sponsors, and it is not endorsed or approved by any company or organization. Product and company names mentioned on this site belong to their owners; using a name here doesn't imply endorsement or approval by — or of — anyone.</p>
-</div></footer>
-<script>
-var META={auto:"Willow Creek Auto — Jim Okafor · Dana Whitfield · Priya Nair. Requirements: Driver’s license + MVR, locked pay plan, weekend availability.",clinic:"Cedar Lane Clinic — Rosa Delgado · Grace Liu · June Watanabe, RN. Requirements: RN license verified; immunizations and employee-health clearance tracked, contents never shown to the hiring manager.",bank:"Willow Creek Community Bank — Marcus Hale · Ava Brooks · Sam Ortiz. Requirements: Bonding/fidelity eligibility and registration currency, checked without revealing identity.",school:"Willow Creek Elementary — Elena Brooks · Noah Grant · James Okafor. Requirements: Teaching certification, fingerprinting and clearances, FERPA training before classroom access."};
-function setInd(k){document.querySelectorAll('[data-ind]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.ind===k?'true':'false')});
-document.querySelectorAll('img[data-step]').forEach(function(im){im.src='assets/walkthrough/walkthrough-'+k+'-'+im.dataset.step+'.jpg'});
-document.getElementById('wkMeta').textContent=META[k];}
-document.querySelectorAll('[data-ind]').forEach(function(b){b.addEventListener('click',function(){setInd(b.dataset.ind)})});
-setInd('auto');
-</script></body></html>
+<body class="w" style="--acc:#8f3a0e;--acc2:#e07a2f;--bg:#f7f1e8;--card:#fffdf8;--line:#e5d5bd;--ink:#211a13;--mut:#66584a"><header class="site"><div class="wrap"><a class="brand" href="index.html"><img src="assets/vizsla-mark.jpg" width="38" height="38" alt=""><span class="wordmark">VIZSLA</span></a>
+<nav class="main navdesk"><ul><li><a href="business.html">Business Home</a></li><li><a href="identy-pro.html" aria-current="page">IDenty Pro</a></li><li><a href="my-hires.html">My Hires</a></li><li><a href="why-identy.html">Why?</a></li><li><a href="compare.html">Comparison</a></li><li><a href="index.html">For Consumers</a></li></ul></nav></div></header><div class="hero"><p class="eyebrow">For Businesses</p><h1>One record. One person.<br>Remembered.</h1>
+    <p>IDenty Pro follows one person from the first application to the retirement card a decade later — including the actual job in between: customers, patients, drawers, gradebooks, paychecks and badges. Choose one workplace and walk its whole story. Each workplace keeps its own theme from the first screen to the last, and the story never jumps between industries.</p>
+    <p class="mock">Walkthrough screens are mockups, labeled honestly on every step: what is shipped, what is designed, what is built and merging. Every person and organization is fictional.</p></div>
+    <div class="doors"><a class="door" href="identy-auto.html" style="--acc:#8f3a0e;--acc2:#e07a2f;--line:#e5d5bd">
+        <p class="kick">Showroom Graphite theme</p><h2>Willow Creek Auto</h2>
+        <p>Priya Nair becomes a Sales Consultant — hiring, the daily job, pay, badge, evaluation, exit, and the card ten years later.</p>
+        <ul><li>Your customers, in one place</li><li>The board, declared</li><li>Paychecks you can actually read</li></ul><span class="go">Walk this workplace →</span></a><a class="door" href="identy-clinic.html" style="--acc:#0f6b5c;--acc2:#3aa48c;--line:#cfe3d8">
+        <p class="kick">Clinic Paper theme</p><h2>Cedar Lane Clinic</h2>
+        <p>June Watanabe, RN becomes a Registered Nurse — hiring, the daily job, pay, badge, evaluation, exit, and the card ten years later.</p>
+        <ul><li>Today's rooms and patients</li><li>Shifts without the group-text chaos</li><li>License, BLS, immunizations — watched for you</li></ul><span class="go">Walk this workplace →</span></a><a class="door" href="identy-bank.html" style="--acc:#1d3a6e;--acc2:#b98a2f;--line:#d3dbe9">
+        <p class="kick">Boardroom Navy theme</p><h2>Willow Creek Community Bank</h2>
+        <p>Sam Ortiz becomes a Teller — hiring, the daily job, pay, badge, evaluation, exit, and the card ten years later.</p>
+        <ul><li>Your drawer, balanced</li><li>Customers you may help — and what you may see</li><li>Paychecks, plainly</li></ul><span class="go">Walk this workplace →</span></a><a class="door" href="identy-school.html" style="--acc:#a63d1f;--acc2:#d98a2b;--line:#ecd9b8">
+        <p class="kick">Reading-Room Paper theme</p><h2>Willow Creek Elementary</h2>
+        <p>James Okafor becomes a 3rd-grade teacher — hiring, the daily job, pay, badge, evaluation, exit, and the card ten years later.</p>
+        <ul><li>Grade assignments, see the class</li><li>The reading race, kindly</li><li>Parent view — their child, only theirs</li></ul><span class="go">Walk this workplace →</span></a></div>
+    <div class="links"><p><a href="identy-inside.html">Inside IDenty Pro — the full feature gallery →</a></p>
+    <p><a href="compare.html">The comparison chart, row by row →</a> · <a href="why-identy.html">Why we built it →</a> · <a href="my-hires.html">My Hires →</a></p>
+    <p>Free and open source. In active development — no download yet, honestly.</p></div>
+<footer class="site"><div class="wrap"><p class="disclaimer">Vizsla OS is an independent, open-source project. It has no corporate or organizational sponsors, and it is not endorsed or approved by any company or organization. Product and company names mentioned on this site belong to their owners; using a name here doesn't imply endorsement or approval by — or of — anyone.</p></div></footer></body></html>
