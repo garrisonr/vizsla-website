@@ -795,6 +795,72 @@
         <figcaption><strong>Karen Doyle.</strong> Teacher, Grade 2, Anytown Elementary.</figcaption>
       </figure>
     </div>
+    <h2>One screen, your colors</h2>
+    <p>Every screenshot above could make this look like a shelf of
+    unrelated systems. It is one system with one token map, and the
+    skin is yours. Below is <strong>the exact same screen</strong>
+    &mdash; the My Hires board, same demo hire, same steps, same
+    dates &mdash; rendered six ways. Click the arrows, or focus the
+    frame and use your left and right keys. Nothing moves but the
+    colors: that is the point. Your business colors, or a theme with
+    a sense of humor &mdash; the record underneath does not care.</p>
+    <style>
+    .theme-carousel{margin:1.8rem 0}
+    .theme-carousel .tc-stage{position:relative}
+    .theme-carousel figure{margin:0;display:none}
+    .theme-carousel figure.on{display:block}
+    .theme-carousel figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:1rem}
+    .theme-carousel figcaption{font-size:1.25rem;line-height:1.45;margin-top:.8rem;color:var(--ink)}
+    .theme-carousel figcaption strong{font-size:1.6rem}
+    .theme-carousel .tc-bar{display:flex;align-items:center;gap:1rem;margin-top:1rem}
+    .theme-carousel .tc-btn{font-size:1.8rem;line-height:1;padding:.7rem 1.4rem;border-radius:999px;border:2px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+    .theme-carousel .tc-btn:hover,.theme-carousel .tc-btn:focus-visible{border-color:var(--ink);outline:none}
+    .theme-carousel .tc-count{font-size:1.15rem;font-weight:700}
+    </style>
+    <div class="theme-carousel" id="theme-carousel" tabindex="0" role="region" aria-roledescription="carousel" aria-label="IDenty Pro themes: the same My Hires screen in six themes">
+      <div class="tc-stage">
+      <figure class="on"><img src="assets/identy-theme-paper.jpg" width="1600" height="1000" alt="My Hires board in the Paper theme: warm white, near-black ink, quiet business colors" loading="lazy">
+      <figcaption><strong>Paper.</strong> The default. Warm white and ink, for people who read all day.</figcaption></figure>
+      <figure><img src="assets/identy-theme-bondi.jpg" width="1600" height="1000" alt="The identical My Hires board in the Bondi theme: blue business colors" loading="lazy">
+      <figcaption><strong>Bondi.</strong> Business blue, head to toe. Same hire, same steps, same dates.</figcaption></figure>
+      <figure><img src="assets/identy-theme-frost.jpg" width="1600" height="1000" alt="The identical My Hires board in the Frost theme: dark slate for night shifts" loading="lazy">
+      <figcaption><strong>Frost.</strong> Dark slate for the night shift and the 2 a.m. orientation prep.</figcaption></figure>
+      <figure><img src="assets/identy-theme-ledger.jpg" width="1600" height="1000" alt="The identical My Hires board in the Ledger theme: cream paper, ledger green, ruled borders" loading="lazy">
+      <figcaption><strong>Ledger.</strong> Cream paper, deep green, ruled borders &mdash; the bound book, minus the handwriting.</figcaption></figure>
+      <figure><img src="assets/identy-theme-bubblegum.jpg" width="1600" height="1000" alt="The identical My Hires board in the Bubblegum preview theme: pink everywhere" loading="lazy">
+      <figcaption><strong>Bubblegum</strong> <em>(preview)</em>. Pink. Unapologetically. The data did not flinch.</figcaption></figure>
+      <figure><img src="assets/identy-theme-arcade.jpg" width="1600" height="1000" alt="The identical My Hires board in the Arcade preview theme: neon on deep purple" loading="lazy">
+      <figcaption><strong>Arcade</strong> <em>(preview)</em>. Neon on deep purple, for HR departments with a high-score table.</figcaption></figure>
+      </div>
+      <div class="tc-bar">
+        <button class="tc-btn" type="button" data-tc="-1" aria-label="Previous theme">&#8592;</button>
+        <span class="tc-count" aria-live="polite">1 of 6 &mdash; Paper</span>
+        <button class="tc-btn" type="button" data-tc="1" aria-label="Next theme">&#8594;</button>
+      </div>
+    </div>
+    <noscript><style>.theme-carousel figure{display:block;margin-bottom:1.5rem}.theme-carousel .tc-bar{display:none}</style></noscript>
+    <script>
+    (function(){
+      var root=document.getElementById('theme-carousel'); if(!root) return;
+      var figs=[].slice.call(root.querySelectorAll('figure'));
+      var names=['Paper','Bondi','Frost','Ledger','Bubblegum (preview)','Arcade (preview)'];
+      var count=root.querySelector('.tc-count'), i=0;
+      function show(n){ i=(n+figs.length)%figs.length;
+        figs.forEach(function(f,k){ f.classList.toggle('on',k===i); });
+        count.textContent=(i+1)+' of '+figs.length+' \u2014 '+names[i]; }
+      root.querySelectorAll('[data-tc]').forEach(function(b){
+        b.addEventListener('click',function(){ show(i+parseInt(b.getAttribute('data-tc'),10)); }); });
+      root.addEventListener('keydown',function(e){
+        if(e.key==='ArrowLeft'){ show(i-1); e.preventDefault(); }
+        if(e.key==='ArrowRight'){ show(i+1); e.preventDefault(); } });
+    })();
+    </script>
+    <p>Paper is the shipped default; Bondi, Frost and Ledger ride the
+    theme build, and Bubblegum and Arcade are preview skins proving
+    the token map stretches that far. Every frame above is a real
+    capture of the working software on demonstration data &mdash; no
+    mockups, no recoloring after the fact.</p>
+
     <h2>Vizsla Post &mdash; the newsletter tool, ours</h2>
     <p>The second member of this shelf is <a href="vizsla-post.html"><strong>Vizsla
     Post</strong></a>, and this time the page gets to say the better thing:
