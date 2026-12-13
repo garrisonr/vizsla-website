@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI, on your terms — Vizsla OS</title>
-<meta name="description" content="IDenty Pro ships no AI of its own — on purpose. Your AI reaches your records through a governed, audited API (MCP in build), on a server that phones no one. With sourced charts: AI in HR platforms, AI in student systems, and the AI providers' own business-vs-consumer terms.">
+<meta name="description" content="IDenty Pro ships no AI of its own — on purpose. Your AI reaches your records through a governed, audited API (MCP shipped in v0.146), on a server that phones no one. With sourced charts: AI in HR platforms, AI in student systems, and the AI providers' own business-vs-consumer terms.">
 <link rel="stylesheet" href="style.css?v=4">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -112,8 +112,8 @@ summary .pcount{font-size:.76rem;font-weight:400;opacity:.62;white-space:nowrap}
     when it answers. With IDenty, those answers are yours.</p>
     <p><strong>Every function, open to your AI.</strong> IDenty&rsquo;s
     published API &mdash; people, time, documents, the library, and
-    everything else a scoped key can reach &mdash; is being exposed through
-    MCP, the Model Context Protocol that OpenAI, Google, Microsoft and
+    everything else a scoped key can reach &mdash; is exposed through
+    MCP (shipped in IDenty Pro v0.146, §106), the Model Context Protocol that OpenAI, Google, Microsoft and
     Anthropic have all adopted as the standard way an AI connects to
     software. Whatever assistant you run can reach everything a scoped key
     can reach, through the same permissions, the same validators and the
@@ -163,7 +163,7 @@ summary .pcount{font-size:.76rem;font-weight:400;opacity:.62;white-space:nowrap}
     draft but can never approve, sign or certify), a per-institution AI
     switch that refuses agent drafting when it&rsquo;s off, and
     agent-written content that is always labelled AI and Unreviewed until a
-    person publishes it. The MCP exposure of that API is in build now. The
+    person publishes it. The MCP exposure of that API shipped in v0.146 (§106). The
     switch, the labels and the audit chain are already live, because they
     matter more than the plug.</p>
 
@@ -216,9 +216,9 @@ summary .pcount{font-size:.76rem;font-weight:400;opacity:.62;white-space:nowrap}
     public record, not a claim that the thing doesn&rsquo;t exist. Ask the
     vendor; if they answer in writing, that answer is worth more than this
     chart. IDenty&rsquo;s column is graded against its own published
-    specification, and its one unfinished piece is labelled
-    <strong>In build</strong>, in the same size type as everything
-    else.</p>
+    specification, and the MCP exposure that used to be labelled
+    <strong>In build</strong> shipped in v0.146 (§106), in the same
+    size type as everything else.</p>
     <p class="cmptools"><button type="button" id="cmpOpen">Expand all sections</button> <button type="button" id="cmpClose">Collapse all</button></p>
 
     <details class="partsec" id="chart-hr" open><summary class="partsum"><h3 class="grp">Chart 1 — AI in the HR platform you run</h3><span class="pcount">7 products · 12 questions</span></summary>
@@ -268,7 +268,7 @@ summary .pcount{font-size:.76rem;font-weight:400;opacity:.62;white-space:nowrap}
         <td>Bundled — Assist rides inside Workforce Now and RUN; pricing is quote-only, so the AI&rsquo;s cost can&rsquo;t be separated out.</td>
         <td>Plan tier — Core $10 / Pro $17 / Elite $25 per employee per month; the deeper AI sits on the higher tiers.</td></tr>
       <tr><td class="feat">Bring your own AI model</td>
-        <td class="idc">Yes — any assistant you run reaches the published API today; the MCP exposure is in build. The model choice is yours.</td>
+        <td class="idc">Yes — any assistant you run reaches the published API today, through MCP (shipped v0.146, §106). The model choice is yours.</td>
         <td>Partial — an MCP Agent Gateway exists, but setup is documented for Extend Professionals, and MSA customers enable it through Innovation Services, a paid professional-services channel.</td>
         <td class="np">Not published</td>
         <td class="np">Not published</td>
@@ -284,7 +284,7 @@ summary .pcount{font-size:.76rem;font-weight:400;opacity:.62;white-space:nowrap}
         <td class="np">Not published</td>
         <td class="np">Not published</td></tr>
       <tr><td class="feat">Open standard (MCP) for your own AI</td>
-        <td class="idc ib">In build — the published API is being exposed through MCP, under the same scoped keys, switch and audit.</td>
+        <td class="idc">Yes — shipped in v0.146 (§106): the published API exposed through MCP, under the same scoped keys, switch and audit.</td>
         <td>Yes, gated — through the Agent Gateway above; a professional-services route, not a self-serve switch.</td>
         <td class="np">Not published</td>
         <td class="np">Not published</td>
@@ -364,7 +364,7 @@ summary .pcount{font-size:.76rem;font-weight:400;opacity:.62;white-space:nowrap}
         <td class="np">Not published — partner access; pricing not published.</td>
         <td class="np">Not published</td></tr>
       <tr><td class="feat">Bring your own AI model</td>
-        <td class="idc">Yes — any assistant you run reaches the published API today; the MCP exposure is in build. The model choice is yours.</td>
+        <td class="idc">Yes — any assistant you run reaches the published API today, through MCP (shipped v0.146, §106). The model choice is yours.</td>
         <td class="np">Not published</td>
         <td class="np">Not published</td>
         <td class="np">Not published</td>
@@ -376,7 +376,7 @@ summary .pcount{font-size:.76rem;font-weight:400;opacity:.62;white-space:nowrap}
         <td class="np">Not published</td>
         <td class="np">Not published</td></tr>
       <tr><td class="feat">Open standard (MCP) for your own AI</td>
-        <td class="idc ib">In build — the published API is being exposed through MCP, under the same scoped keys, switch and audit.</td>
+        <td class="idc">Yes — shipped in v0.146 (§106): the published API exposed through MCP, under the same scoped keys, switch and audit.</td>
         <td class="np">Not published</td>
         <td class="np">Not published</td>
         <td class="np">Not published</td>
@@ -508,7 +508,7 @@ summary .pcount{font-size:.76rem;font-weight:400;opacity:.62;white-space:nowrap}
     money) and the §83 institution AI switch and agent-authorship law
     (Draft + AI-labelled + Unreviewed; agents never publish), both shipped
     in the current build. The MCP exposure is BENCHMARK item 33 (§106),
-    in build at the checked date.</p>
+    shipped in IDenty Pro v0.146.</p>
     <p><strong>HR platforms.</strong>
     <a href="https://newsroom.workday.com/2025-09-16-Workday-Illuminate-TM-Expands-with-New-AI-Agents-for-HR,-Finance,-and-Industry?asPDF=1">Workday&rsquo;s Illuminate / Flex Credits announcement</a>;
     Workday&rsquo;s data-contribution defaults as footnoted from its
