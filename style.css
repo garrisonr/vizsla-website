@@ -155,6 +155,9 @@ figure.shot.showframe .sf-name{
 .principles li{background:var(--bg-raise); border:1px solid var(--line); border-radius:1rem; padding:1.05rem 1.2rem; max-width:52rem}
 .principles h3{font-family:var(--font-display); margin:0 0 .35rem; font-size:1.3rem}
 .principles p{margin:0; color:var(--ink-muted)}
+.principles .status{margin-top:.55rem; font-size:.95rem}
+.principles .status strong{color:var(--russet-deep)}
+@media (prefers-color-scheme:dark){ .principles .status strong{color:var(--russet)} }
 blockquote.gentle{
   font-family:var(--font-reading); font-size:1.15rem; font-style:italic;
   border-left:4px solid var(--russet); margin:1.2rem 0; padding:.2rem 0 .2rem 1rem; max-width:44rem;

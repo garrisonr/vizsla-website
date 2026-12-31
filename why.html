@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Why Vizsla? — Vizsla OS</title>
 <meta name="description" content="Pick the life that&rsquo;s yours — parent, teacher, student, plumber, electrician, delivery driver, gig worker, gamer, audiophile, videophile, caregiver and more — and see the Vizsla OS programs built for it, and why each one beats the usual way.">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <noscript><style>.rolepanel[hidden]{display:block}</style></noscript>
@@ -1203,6 +1203,209 @@
     keystroke at all, no copy ever happens &mdash; and no operating system can
     save a copy that doesn&rsquo;t exist. Vizsla fixes everything after the
     keystroke. The keystroke itself is between you and the app.</p>
+  </section>
+
+  <section class="block" aria-labelledby="top12-h">
+    <p class="eyebrow">The little things, counted</p>
+    <h2 id="top12-h">Our Top 12</h2>
+    <p>Twelve small ways the big systems waste your day &mdash; the copy that
+    vanishes, the update that takes the machine, the printer that swears it
+    doesn&rsquo;t exist &mdash; and what Vizsla OS does about each one. Every
+    item carries its honest status, in plain words. <strong>Shipped</strong>
+    means built, published, and running on our own machines today.
+    <strong>Built into the design</strong> means it is a rule the system is
+    built to &mdash; the law, stated as a law, not dressed up as a finished
+    feature. Where a fix is still rolling out to every machine, the item
+    says so.</p>
+    <ul class="principles">
+      <li>
+        <h3>1. Copy means copied</h3>
+        <p>You copy something, the app you copied from closes, and your copy
+        dies with it &mdash; or you paste whatever stale thing you copied an
+        hour ago. Vizsla runs a Clipboard Service that takes ownership of
+        every copy the instant it happens, text and images alike, and serves
+        every paste from the system&rsquo;s own store. The full story is the
+        section right above this list.</p>
+        <p class="status"><strong>Status: shipped.</strong> Running on our
+        main machine today, proven with 4 of 4 copy-and-paste trials matching
+        byte for byte &mdash; including a copy whose app was killed
+        mid-paste. The rest of the fleet gets it at their next seating.</p>
+      </li>
+      <li>
+        <h3>2. Num Lock is on, and the sign-in screen is listening</h3>
+        <p>You type your PIN and the number pad types arrows &mdash; or
+        nothing &mdash; and your password &ldquo;mysteriously&rdquo; fails.
+        On Windows the fix is a registry string set by hand in 2 places.
+        Vizsla seeds Num Lock ON at install, for the sign-in screen and for
+        your session alike, on every machine &mdash; and if you turn it off
+        yourself, that choice is yours and the system never fights you. If an
+        update or a rebuild ever loses the setting, the system checker says
+        so in plain words instead of letting you find out mid-password. The
+        same screen takes your typing from the first keystroke: no dead
+        field eating the first letters of your password.</p>
+        <p class="status"><strong>Status: shipped.</strong> Seeded on all 3
+        of our machines, at the sign-in screen and in the session, and
+        guarded by the checker ever since.</p>
+      </li>
+      <li>
+        <h3>3. Typing is sacred</h3>
+        <p>You&rsquo;re mid-sentence and some window pops up and eats what
+        you&rsquo;re typing &mdash; or your Enter key &ldquo;agrees&rdquo;
+        to a dialog you never saw. In Vizsla that is against the law at the
+        deepest level of the system: a new window never takes your keyboard
+        while you are typing. It opens underneath, with a quiet signal that
+        it&rsquo;s waiting, and focus is something a window is given &mdash;
+        never something it takes.</p>
+        <p class="status"><strong>Status: built into the design</strong>
+        &mdash; a written rule the whole system is built to. Its loudest
+        symptom is already fixed on the machines we run today: click an app
+        and the window just opens, focused, because you clicked it. No
+        &ldquo;&lt;App&gt; is ready&rdquo; billboard announcing the obvious.</p>
+      </li>
+      <li>
+        <h3>4. Notifications that nag</h3>
+        <p>35 alerts, and it&rsquo;s just email. Nothing is urgent, but the
+        computer acts like the house is on fire &mdash; a red badge with a
+        number, climbing. The Vizsla bell keeps its voice down: no counts
+        anywhere, never red, never pulsing. Something arrived? One still dot.
+        The same alert arriving again folds into its own row instead of
+        stacking. Open the bell and it reads like a person catching you up:
+        &ldquo;While you were away&rdquo; at the top, and &ldquo;All caught
+        up&rdquo; when you&rsquo;re done.</p>
+        <p class="status"><strong>Status: shipped.</strong> The Quiet Bell,
+        in Panel Host 0.2.19, published in the family catalog at generation
+        821 and live on our machines. Reviewed by outside eyes before it
+        published, like everything we ship.</p>
+      </li>
+      <li>
+        <h3>5. The update that takes your machine</h3>
+        <p>You were working, and your computer restarted itself for an
+        update. Your work is just&hellip; gone. Not here. Updates download
+        in the background and wait. Installing them is your act &mdash; 1
+        act. A restart that will be needed is named in plain words
+        <em>before</em> you act, never sprung on you during: how many
+        updates are waiting, whether a system kernel is among them, and
+        whether a restart follows. The restart happens when <em>you</em>
+        restart &mdash; never on a timer, never on a deadline that collects
+        while you&rsquo;re busy. Family apps keep the same manners: install
+        is an act, the previous version is kept, and rolling back is 1 tap.</p>
+        <p class="status"><strong>Status: shipped.</strong> The guard is
+        pinned and live on our main machine today &mdash; nothing installs
+        itself, nothing reboots on its own &mdash; it rides the install kit
+        to every new machine, and the system checker raises a flag if
+        anything ever tries to re-arm a silent install.</p>
+      </li>
+      <li>
+        <h3>6. Caps Lock, the silent shout</h3>
+        <p>MY PASSWORD IS FINE. Oh. Caps Lock was on &mdash; the whole time,
+        and nothing anywhere told you. Now something does: while Caps Lock
+        is on, a pill on the bar says CAPS LOCK, in plain sight, the whole
+        time it&rsquo;s on. It vanishes the moment Caps Lock goes off, and
+        if a keyboard gives the system no way to know, the bar says nothing
+        rather than guess.</p>
+        <p class="status"><strong>Status: shipped, with 1 piece still
+        seating.</strong> The bar pill shipped in Panel Host 0.2.19
+        (generation 821) and is live on our machines. The same warning
+        inside the sign-in screen&rsquo;s password field is built and
+        tested; seating it is a supervised install step that hasn&rsquo;t
+        run yet, and this page won&rsquo;t pretend otherwise.</p>
+      </li>
+      <li>
+        <h3>7. The printer that vanishes</h3>
+        <p>The printer is right there. It printed yesterday. Today the
+        computer swears it doesn&rsquo;t exist &mdash; because home printers
+        sleep, drop off the network, and stop answering, while the computer
+        keeps pointing at yesterday and reporting &ldquo;offline&rdquo;
+        forever. The Vizsla print face asks the printer itself whether
+        it&rsquo;s there. Silence gets the truth in plain words:
+        <strong>&ldquo;Asleep or off the network&rdquo;</strong> &mdash;
+        most likely asleep, not broken, tap its power button &mdash; with a
+        Check again button that asks again the moment you&rsquo;ve woken it.
+        When the printer answers, the card is exactly as it always was.</p>
+        <p class="status"><strong>Status: shipped.</strong> Printer 0.5.0,
+        published in the family catalog at generation 820 and seated on our
+        machines, proven against a printer awake, asleep, and unreachable.
+        The honest limit stands: no operating system can wake a printer that
+        has left the network &mdash; we just refuse to call asleep
+        &ldquo;broken.&rdquo;</p>
+      </li>
+      <li>
+        <h3>8. Your defaults, reset for you</h3>
+        <p>You set your browser. An update happens. Now everything opens in
+        the other one, and you did not agree to this. The Vizsla Defaults
+        Guard watches every place a default can move &mdash; which app opens
+        your photos, your documents, your web links. When one changes, it
+        asks once, in plain words, with 2 buttons: <strong>Put it
+        back</strong>, or <strong>Keep the change</strong>. Putting it back
+        is 1 tap, and the guard reads the default fresh afterward to prove
+        it took. It never accuses: it can&rsquo;t tell your own change from
+        an update&rsquo;s quiet theft, so it asks either way, and an ignored
+        question changes nothing.</p>
+        <p class="status"><strong>Status: shipped.</strong> Running and
+        proven on our main machine today, standing guard over 66 kinds of
+        files and links &mdash; in testing it caught a staged theft in 1
+        second and put the default back on the first ask. The other
+        machines get their guards as they come home.</p>
+      </li>
+      <li>
+        <h3>9. Buttons that do nothing, and fake data wearing a
+        &ldquo;live&rdquo; badge</h3>
+        <p>You tap the button and nothing happens. Half the screen is
+        made-up sample data pretending to be your stuff. You can&rsquo;t
+        tell what&rsquo;s real, so you stop trusting all of it. The Vizsla
+        rule is short enough to fit on the wall: <strong>no silent buttons;
+        no demo data under a live banner; errors in plain words.</strong>
+        Every control works, or says why it can&rsquo;t. Every screen shows
+        your real things, or says plainly that it isn&rsquo;t.</p>
+        <p class="status"><strong>Status: built into the design</strong>
+        &mdash; a standing law every Vizsla app is built and reviewed
+        against, stated as the standard it is. Our own apps have been
+        caught breaking it, and fixed; the rule is what they&rsquo;re held
+        to, not a promise that no build ever slipped.</p>
+      </li>
+      <li>
+        <h3>10. &ldquo;Just type the file path&rdquo;</h3>
+        <p>The program wants you to type
+        <em>/home/something/something-else</em> from memory, like a terminal
+        from 1987 &mdash; or it hands you a command to copy into a black
+        window and calls that &ldquo;instructions.&rdquo; That is the
+        computer&rsquo;s bookkeeping pushed onto the human. Vizsla&rsquo;s
+        rule: real file pickers everywhere. You point at the file; the
+        machine remembers where it lives. And no family app may hand you a
+        command, a script path, or a settings file to edit as its idea of
+        help &mdash; the fix ships in the app, or the gap is filed as ours
+        to close.</p>
+        <p class="status"><strong>Status: built into the design</strong>
+        &mdash; doctrine, hardened into a gate every family build passes
+        through.</p>
+      </li>
+      <li>
+        <h3>11. One screenshot tool</h3>
+        <p>Which screenshot tool is it on this machine? Why are there 3? On
+        Vizsla there is 1: Screensnips, the same on every machine, sitting
+        in the family catalog next to everything else.</p>
+        <p class="status"><strong>Status: shipped</strong> &mdash; and a
+        modest claim, honestly made. Windows was never bad at this; the
+        Linux side had a different tool on every box. Here it is 1 tool,
+        everywhere, and that is the whole brag.</p>
+      </li>
+      <li>
+        <h3>12. Scroll direction, in the open</h3>
+        <p>The page scrolls the wrong way. It scrolled the right way on your
+        other computer. 2 conventions compete, the labels contradict each
+        other, and every system buries the switch somewhere different.
+        Vizsla puts 1 plain-words choice &mdash; which way the page moves
+        when you scroll &mdash; on the simple settings floor, next to
+        pointer speed, where you can find it. And it sticks.</p>
+        <p class="status"><strong>Status: built into the design.</strong>
+        Every system has this switch somewhere; our whole claim is that ours
+        is in the open, in plain words. That is a small claim, and it is the
+        true one.</p>
+      </li>
+    </ul>
+    <p>That&rsquo;s the 12. When one of them changes status &mdash; a seat
+    lands, a design becomes a build &mdash; this page changes with it. That,
+    too, is the point.</p>
   </section>
 
   <section class="block">
